@@ -1,7 +1,606 @@
 {
   "version": 1,
-  "updatedAt": 1796407256956,
+  "updatedAt": 1796410856882,
   "snapshots": [
+    {
+      "ts": 1796410856882,
+      "source": "cloud",
+      "players": [
+        {
+          "tmId": "8198",
+          "name": "Cristiano  Ronaldo",
+          "normName": "cristiano ronaldo",
+          "marketValue": "€10.00M",
+          "relativeUrl": "/cristiano-ronaldo/profil/spieler/8198",
+          "ranks": {
+            "co.uk": 1,
+            "es": 1,
+            "de": 4,
+            "nl": 3,
+            "com": 3,
+            "fr": 3
+          }
+        },
+        {
+          "tmId": "1405569",
+          "name": "Cristiano Júnior",
+          "normName": "cristiano junior",
+          "marketValue": null,
+          "relativeUrl": "/cristiano-junior/profil/spieler/1405569",
+          "ranks": {
+            "co.uk": 2,
+            "es": 5,
+            "de": 9,
+            "com": 2
+          }
+        },
+        {
+          "tmId": "937958",
+          "name": "Lamine Yamal",
+          "normName": "lamine yamal",
+          "marketValue": "€220.00M",
+          "relativeUrl": "/lamine-yamal/profil/spieler/937958",
+          "ranks": {
+            "co.uk": 3,
+            "us": 9,
+            "com": 5
+          }
+        },
+        {
+          "tmId": "28003",
+          "name": "Lionel Messi",
+          "normName": "lionel messi",
+          "marketValue": "€15.00M",
+          "relativeUrl": "/lionel-messi/profil/spieler/28003",
+          "ranks": {
+            "co.uk": 4,
+            "es": 7,
+            "fr": 8
+          }
+        },
+        {
+          "tmId": "886030",
+          "name": "Hugo Sandoval",
+          "normName": "hugo sandoval",
+          "marketValue": "€350.00K",
+          "relativeUrl": "/hugo-sandoval/profil/spieler/886030",
+          "ranks": {
+            "co.uk": 5,
+            "com": 1
+          }
+        },
+        {
+          "tmId": "971570",
+          "name": "Endrick",
+          "normName": "endrick",
+          "marketValue": "€40.00M",
+          "relativeUrl": "/endrick/profil/spieler/971570",
+          "ranks": {
+            "co.uk": 6,
+            "com": 4,
+            "it": 1
+          }
+        },
+        {
+          "tmId": "925862",
+          "name": "Esmir Bajraktarevic",
+          "normName": "esmir bajraktarevic",
+          "marketValue": "€13.00M",
+          "relativeUrl": "/esmir-bajraktarevic/profil/spieler/925862",
+          "ranks": {
+            "co.uk": 7,
+            "com": 8
+          }
+        },
+        {
+          "tmId": "917911",
+          "name": "Anis Hadj Moussa",
+          "normName": "anis hadj moussa",
+          "marketValue": "€32.00M",
+          "relativeUrl": "/anis-hadj-moussa/profil/spieler/917911",
+          "ranks": {
+            "co.uk": 8,
+            "com": 6,
+            "fr": 2
+          }
+        },
+        {
+          "tmId": "720518",
+          "name": "Roberto Fernández",
+          "normName": "roberto fernandez",
+          "marketValue": "€20.00M",
+          "relativeUrl": "/roberto-fernandez/profil/spieler/720518",
+          "ranks": {
+            "co.uk": 9
+          }
+        },
+        {
+          "tmId": "134425",
+          "name": "Raheem Sterling",
+          "normName": "raheem sterling",
+          "marketValue": "€1.50M",
+          "relativeUrl": "/raheem-sterling/profil/spieler/134425",
+          "ranks": {
+            "co.uk": 10
+          }
+        },
+        {
+          "tmId": "105470",
+          "name": "Alisson",
+          "normName": "alisson",
+          "marketValue": "€15.00M",
+          "relativeUrl": "/alisson/profil/spieler/105470",
+          "ranks": {
+            "us": 1
+          }
+        },
+        {
+          "tmId": "470607",
+          "name": "Brennan Johnson",
+          "normName": "brennan johnson",
+          "marketValue": "€25.00M",
+          "relativeUrl": "/brennan-johnson/profil/spieler/470607",
+          "ranks": {
+            "us": 2
+          }
+        },
+        {
+          "tmId": "27577",
+          "name": "Clint Dempsey",
+          "normName": "clint dempsey",
+          "marketValue": "€0.00",
+          "relativeUrl": "/clint-dempsey/profil/spieler/27577",
+          "ranks": {
+            "us": 3
+          }
+        },
+        {
+          "tmId": "29241",
+          "name": "Thiago Silva",
+          "normName": "thiago silva",
+          "marketValue": "€500.00K",
+          "relativeUrl": "/thiago-silva/profil/spieler/29241",
+          "ranks": {
+            "us": 4
+          }
+        },
+        {
+          "tmId": "661126",
+          "name": "Rocco Ríos Novo",
+          "normName": "rocco rios novo",
+          "marketValue": "€500.00K",
+          "relativeUrl": "/rocco-rios-novo/profil/spieler/661126",
+          "ranks": {
+            "us": 5
+          }
+        },
+        {
+          "tmId": "698164",
+          "name": "Freddie Potts",
+          "normName": "freddie potts",
+          "marketValue": "€10.00M",
+          "relativeUrl": "/freddie-potts/profil/spieler/698164",
+          "ranks": {
+            "us": 6
+          }
+        },
+        {
+          "tmId": "647235",
+          "name": "Cade Cowell",
+          "normName": "cade cowell",
+          "marketValue": "€3.80M",
+          "relativeUrl": "/cade-cowell/profil/spieler/647235",
+          "ranks": {
+            "us": 7
+          }
+        },
+        {
+          "tmId": "644782",
+          "name": "Luis Barraza",
+          "normName": "luis barraza",
+          "marketValue": "€300.00K",
+          "relativeUrl": "/luis-barraza/profil/spieler/644782",
+          "ranks": {
+            "us": 8
+          }
+        },
+        {
+          "tmId": "38253",
+          "name": "Robert Lewandowski",
+          "normName": "robert lewandowski",
+          "marketValue": "€7.00M",
+          "relativeUrl": "/robert-lewandowski/profil/spieler/38253",
+          "ranks": {
+            "us": 10,
+            "de": 5
+          }
+        },
+        {
+          "tmId": "455181",
+          "name": "Jorge de Frutos",
+          "normName": "jorge de frutos",
+          "marketValue": "€12.00M",
+          "relativeUrl": "/jorge-de-frutos/profil/spieler/455181",
+          "ranks": {
+            "es": 2
+          }
+        },
+        {
+          "tmId": "943837",
+          "name": "Vitor Roque",
+          "normName": "vitor roque",
+          "marketValue": "€38.00M",
+          "relativeUrl": "/vitor-roque/profil/spieler/943837",
+          "ranks": {
+            "es": 3
+          }
+        },
+        {
+          "tmId": "537765",
+          "name": "Pablo Rodríguez",
+          "normName": "pablo rodriguez",
+          "marketValue": "€3.50M",
+          "relativeUrl": "/pablo-rodriguez/profil/spieler/537765",
+          "ranks": {
+            "es": 4
+          }
+        },
+        {
+          "tmId": "439108",
+          "name": "Lucas Di Yorio",
+          "normName": "lucas di yorio",
+          "marketValue": "€2.00M",
+          "relativeUrl": "/lucas-di-yorio/profil/spieler/439108",
+          "ranks": {
+            "es": 6
+          }
+        },
+        {
+          "tmId": "4276",
+          "name": "Carlos Tévez",
+          "normName": "carlos tevez",
+          "marketValue": "€0.00",
+          "relativeUrl": "/carlos-tevez/profil/spieler/4276",
+          "ranks": {
+            "es": 8
+          }
+        },
+        {
+          "tmId": "861410",
+          "name": "Arda Güler",
+          "normName": "arda guler",
+          "marketValue": "€100.00M",
+          "relativeUrl": "/arda-gueler/profil/spieler/861410",
+          "ranks": {
+            "es": 9,
+            "com": 7
+          }
+        },
+        {
+          "tmId": "948294",
+          "name": "Nico Paz",
+          "normName": "nico paz",
+          "marketValue": "€80.00M",
+          "relativeUrl": "/nico-paz/profil/spieler/948294",
+          "ranks": {
+            "es": 10
+          }
+        },
+        {
+          "tmId": "1401127",
+          "name": "David Podar-Stiube",
+          "normName": "david podar stiube",
+          "marketValue": null,
+          "relativeUrl": "/david-podar-stiube/profil/spieler/1401127",
+          "ranks": {
+            "de": 1,
+            "nl": 7
+          }
+        },
+        {
+          "tmId": "1261029",
+          "name": "Noah Codjo-Evora",
+          "normName": "noah codjo evora",
+          "marketValue": "€200.00K",
+          "relativeUrl": "/noah-codjo-evora/profil/spieler/1261029",
+          "ranks": {
+            "de": 2,
+            "fr": 9
+          }
+        },
+        {
+          "tmId": "187492",
+          "name": "Julian Brandt",
+          "normName": "julian brandt",
+          "marketValue": "€10.00M",
+          "relativeUrl": "/julian-brandt/profil/spieler/187492",
+          "ranks": {
+            "de": 3
+          }
+        },
+        {
+          "tmId": "342968",
+          "name": "Christian Kinsombi",
+          "normName": "christian kinsombi",
+          "marketValue": "€300.00K",
+          "relativeUrl": "/christian-kinsombi/profil/spieler/342968",
+          "ranks": {
+            "de": 6
+          }
+        },
+        {
+          "tmId": "378874",
+          "name": "Lex Tyger Lobinger",
+          "normName": "lex tyger lobinger",
+          "marketValue": "€600.00K",
+          "relativeUrl": "/lex-tyger-lobinger/profil/spieler/378874",
+          "ranks": {
+            "de": 7
+          }
+        },
+        {
+          "tmId": "937226",
+          "name": "Jannis Bärtl",
+          "normName": "jannis bartl",
+          "marketValue": "€125.00K",
+          "relativeUrl": "/jannis-baertl/profil/spieler/937226",
+          "ranks": {
+            "de": 8
+          }
+        },
+        {
+          "tmId": "40680",
+          "name": "Sven Ulreich",
+          "normName": "sven ulreich",
+          "marketValue": "€500.00K",
+          "relativeUrl": "/sven-ulreich/profil/spieler/40680",
+          "ranks": {
+            "de": 10
+          }
+        },
+        {
+          "tmId": "1194905",
+          "name": "Abdellah Ouazane",
+          "normName": "abdellah ouazane",
+          "marketValue": "€20.00M",
+          "relativeUrl": "/abdellah-ouazane/profil/spieler/1194905",
+          "ranks": {
+            "nl": 1,
+            "fr": 6
+          }
+        },
+        {
+          "tmId": "683571",
+          "name": "Tolu Arokodare",
+          "normName": "tolu arokodare",
+          "marketValue": "€25.00M",
+          "relativeUrl": "/tolu-arokodare/profil/spieler/683571",
+          "ranks": {
+            "nl": 2
+          }
+        },
+        {
+          "tmId": "1242209",
+          "name": "Mohamed Abdalla",
+          "normName": "mohamed abdalla",
+          "marketValue": "€2.00M",
+          "relativeUrl": "/mohamed-abdalla/profil/spieler/1242209",
+          "ranks": {
+            "nl": 4
+          }
+        },
+        {
+          "tmId": "1002305",
+          "name": "Sondre Ørjasæter",
+          "normName": "sondre orjasaeter",
+          "marketValue": "€18.00M",
+          "relativeUrl": "/sondre-oerjasaeter/profil/spieler/1002305",
+          "ranks": {
+            "nl": 5
+          }
+        },
+        {
+          "tmId": "459988",
+          "name": "Gennaro Borrelli",
+          "normName": "gennaro borrelli",
+          "marketValue": "€3.00M",
+          "relativeUrl": "/gennaro-borrelli/profil/spieler/459988",
+          "ranks": {
+            "nl": 6
+          }
+        },
+        {
+          "tmId": "816968",
+          "name": "Mardoché Hiddinga",
+          "normName": "mardoche hiddinga",
+          "marketValue": null,
+          "relativeUrl": "/mardoche-hiddinga/profil/spieler/816968",
+          "ranks": {
+            "nl": 8
+          }
+        },
+        {
+          "tmId": "987370",
+          "name": "Thijs Kraaijeveld",
+          "normName": "thijs kraaijeveld",
+          "marketValue": "€8.00M",
+          "relativeUrl": "/thijs-kraaijeveld/profil/spieler/987370",
+          "ranks": {
+            "nl": 9
+          }
+        },
+        {
+          "tmId": "961050",
+          "name": "Ismaël Baouf",
+          "normName": "ismael baouf",
+          "marketValue": "€5.00M",
+          "relativeUrl": "/ismael-baouf/profil/spieler/961050",
+          "ranks": {
+            "nl": 10
+          }
+        },
+        {
+          "tmId": "598577",
+          "name": "Florian Wirtz",
+          "normName": "florian wirtz",
+          "marketValue": "€85.00M",
+          "relativeUrl": "/florian-wirtz/profil/spieler/598577",
+          "ranks": {
+            "com": 9
+          }
+        },
+        {
+          "tmId": "411295",
+          "name": "Raphinha",
+          "normName": "raphinha",
+          "marketValue": "€70.00M",
+          "relativeUrl": "/raphinha/profil/spieler/411295",
+          "ranks": {
+            "com": 10
+          }
+        },
+        {
+          "tmId": "425226",
+          "name": "Roberto Convitto",
+          "normName": "roberto convitto",
+          "marketValue": "€75.00K",
+          "relativeUrl": "/roberto-convitto/profil/spieler/425226",
+          "ranks": {
+            "it": 2
+          }
+        },
+        {
+          "tmId": "318204",
+          "name": "David Raum",
+          "normName": "david raum",
+          "marketValue": "€25.00M",
+          "relativeUrl": "/david-raum/profil/spieler/318204",
+          "ranks": {
+            "it": 3
+          }
+        },
+        {
+          "tmId": "326029",
+          "name": "Donyell Malen",
+          "normName": "donyell malen",
+          "marketValue": "€55.00M",
+          "relativeUrl": "/donyell-malen/profil/spieler/326029",
+          "ranks": {
+            "it": 4
+          }
+        },
+        {
+          "tmId": "669380",
+          "name": "Kōnstantinos Koulierakīs",
+          "normName": "konstantinos koulierakis",
+          "marketValue": "€20.00M",
+          "relativeUrl": "/konstantinos-koulierakis/profil/spieler/669380",
+          "ranks": {
+            "it": 5
+          }
+        },
+        {
+          "tmId": "1049598",
+          "name": "Diego Pugno",
+          "normName": "diego pugno",
+          "marketValue": "€800.00K",
+          "relativeUrl": "/diego-pugno/profil/spieler/1049598",
+          "ranks": {
+            "it": 6
+          }
+        },
+        {
+          "tmId": "331726",
+          "name": "Tammy Abraham",
+          "normName": "tammy abraham",
+          "marketValue": "€18.00M",
+          "relativeUrl": "/tammy-abraham/profil/spieler/331726",
+          "ranks": {
+            "it": 7
+          }
+        },
+        {
+          "tmId": "406040",
+          "name": "Ademola Lookman",
+          "normName": "ademola lookman",
+          "marketValue": "€40.00M",
+          "relativeUrl": "/ademola-lookman/profil/spieler/406040",
+          "ranks": {
+            "it": 8
+          }
+        },
+        {
+          "tmId": "929899",
+          "name": "Rahim Alhassane",
+          "normName": "rahim alhassane",
+          "marketValue": "€3.50M",
+          "relativeUrl": "/rahim-alhassane/profil/spieler/929899",
+          "ranks": {
+            "it": 9
+          }
+        },
+        {
+          "tmId": "203005",
+          "name": "Nicola Loiodice",
+          "normName": "nicola loiodice",
+          "marketValue": "€0.00",
+          "relativeUrl": "/nicola-loiodice/profil/spieler/203005",
+          "ranks": {
+            "it": 10
+          }
+        },
+        {
+          "tmId": "1176866",
+          "name": "Motez Nourani",
+          "normName": "motez nourani",
+          "marketValue": "€150.00K",
+          "relativeUrl": "/motez-nourani/profil/spieler/1176866",
+          "ranks": {
+            "fr": 1
+          }
+        },
+        {
+          "tmId": "911990",
+          "name": "Ilyes Hamache",
+          "normName": "ilyes hamache",
+          "marketValue": "€2.50M",
+          "relativeUrl": "/ilyes-hamache/profil/spieler/911990",
+          "ranks": {
+            "fr": 4
+          }
+        },
+        {
+          "tmId": "667965",
+          "name": "Oussama Targhalline",
+          "normName": "oussama targhalline",
+          "marketValue": "€18.00M",
+          "relativeUrl": "/oussama-targhalline/profil/spieler/667965",
+          "ranks": {
+            "fr": 5
+          }
+        },
+        {
+          "tmId": "126710",
+          "name": "Layvin Kurzawa",
+          "normName": "layvin kurzawa",
+          "marketValue": "€0.00",
+          "relativeUrl": "/layvin-kurzawa/profil/spieler/126710",
+          "ranks": {
+            "fr": 7
+          }
+        },
+        {
+          "tmId": "1194813",
+          "name": "Enzo Kana-Biyik",
+          "normName": "enzo kana biyik",
+          "marketValue": "€500.00K",
+          "relativeUrl": "/enzo-kana-biyik/profil/spieler/1194813",
+          "ranks": {
+            "fr": 10
+          }
+        }
+      ]
+    },
     {
       "ts": 1796407256956,
       "source": "cloud",
@@ -22944,596 +23543,6 @@
           "relativeUrl": "/federico-agazzi/profil/spieler/729536",
           "ranks": {
             "it": 10
-          }
-        }
-      ]
-    },
-    {
-      "ts": 1796277662868,
-      "source": "cloud",
-      "players": [
-        {
-          "tmId": "598577",
-          "name": "Florian Wirtz",
-          "normName": "florian wirtz",
-          "marketValue": "€85.00M",
-          "relativeUrl": "/florian-wirtz/profil/spieler/598577",
-          "ranks": {
-            "co.uk": 1,
-            "com": 1,
-            "de": 1,
-            "es": 6
-          }
-        },
-        {
-          "tmId": "861410",
-          "name": "Arda Güler",
-          "normName": "arda guler",
-          "marketValue": "€100.00M",
-          "relativeUrl": "/arda-gueler/profil/spieler/861410",
-          "ranks": {
-            "co.uk": 2,
-            "com": 2,
-            "de": 3,
-            "fr": 6,
-            "nl": 8,
-            "us": 3
-          }
-        },
-        {
-          "tmId": "937958",
-          "name": "Lamine Yamal",
-          "normName": "lamine yamal",
-          "marketValue": "€220.00M",
-          "relativeUrl": "/lamine-yamal/profil/spieler/937958",
-          "ranks": {
-            "co.uk": 3,
-            "com": 3,
-            "de": 4,
-            "fr": 9,
-            "us": 10,
-            "it": 2,
-            "es": 2
-          }
-        },
-        {
-          "tmId": "8198",
-          "name": "Cristiano  Ronaldo",
-          "normName": "cristiano ronaldo",
-          "marketValue": "€10.00M",
-          "relativeUrl": "/cristiano-ronaldo/profil/spieler/8198",
-          "ranks": {
-            "co.uk": 4,
-            "com": 4,
-            "fr": 7
-          }
-        },
-        {
-          "tmId": "411295",
-          "name": "Raphinha",
-          "normName": "raphinha",
-          "marketValue": "€70.00M",
-          "relativeUrl": "/raphinha/profil/spieler/411295",
-          "ranks": {
-            "co.uk": 5,
-            "com": 5,
-            "de": 6,
-            "fr": 4
-          }
-        },
-        {
-          "tmId": "877677",
-          "name": "Sharif Aminzada",
-          "normName": "sharif aminzada",
-          "marketValue": null,
-          "relativeUrl": "/sharif-aminzada/profil/spieler/877677",
-          "ranks": {
-            "co.uk": 6,
-            "com": 6
-          }
-        },
-        {
-          "tmId": "418560",
-          "name": "Erling Haaland",
-          "normName": "erling haaland",
-          "marketValue": "€220.00M",
-          "relativeUrl": "/erling-haaland/profil/spieler/418560",
-          "ranks": {
-            "co.uk": 7,
-            "com": 7
-          }
-        },
-        {
-          "tmId": "1514978",
-          "name": "Sharif Karimi",
-          "normName": "sharif karimi",
-          "marketValue": null,
-          "relativeUrl": "/sharif-karimi/profil/spieler/1514978",
-          "ranks": {
-            "co.uk": 8,
-            "com": 8
-          }
-        },
-        {
-          "tmId": "326031",
-          "name": "Matthijs de Ligt",
-          "normName": "matthijs de ligt",
-          "marketValue": "€25.00M",
-          "relativeUrl": "/matthijs-de-ligt/profil/spieler/326031",
-          "ranks": {
-            "co.uk": 9,
-            "com": 9
-          }
-        },
-        {
-          "tmId": "398065",
-          "name": "Harvey Barnes",
-          "normName": "harvey barnes",
-          "marketValue": "€35.00M",
-          "relativeUrl": "/harvey-barnes/profil/spieler/398065",
-          "ranks": {
-            "co.uk": 10,
-            "com": 10
-          }
-        },
-        {
-          "tmId": "692368",
-          "name": "Younes Ebnoutalib",
-          "normName": "younes ebnoutalib",
-          "marketValue": "€18.00M",
-          "relativeUrl": "/younes-ebnoutalib/profil/spieler/692368",
-          "ranks": {
-            "de": 2
-          }
-        },
-        {
-          "tmId": "930781",
-          "name": "Pio Esposito",
-          "normName": "pio esposito",
-          "marketValue": "€50.00M",
-          "relativeUrl": "/pio-esposito/profil/spieler/930781",
-          "ranks": {
-            "de": 5
-          }
-        },
-        {
-          "tmId": "314288",
-          "name": "Lukas Nmecha",
-          "normName": "lukas nmecha",
-          "marketValue": "€10.00M",
-          "relativeUrl": "/lukas-nmecha/profil/spieler/314288",
-          "ranks": {
-            "de": 7
-          }
-        },
-        {
-          "tmId": "605268",
-          "name": "Igor Matanovic",
-          "normName": "igor matanovic",
-          "marketValue": "€30.00M",
-          "relativeUrl": "/igor-matanovic/profil/spieler/605268",
-          "ranks": {
-            "de": 8
-          }
-        },
-        {
-          "tmId": "474800",
-          "name": "Facundo Medina",
-          "normName": "facundo medina",
-          "marketValue": "€22.00M",
-          "relativeUrl": "/facundo-medina/profil/spieler/474800",
-          "ranks": {
-            "de": 9
-          }
-        },
-        {
-          "tmId": "368891",
-          "name": "Arthur Theate",
-          "normName": "arthur theate",
-          "marketValue": "€15.00M",
-          "relativeUrl": "/arthur-theate/profil/spieler/368891",
-          "ranks": {
-            "de": 10
-          }
-        },
-        {
-          "tmId": "28003",
-          "name": "Lionel Messi",
-          "normName": "lionel messi",
-          "marketValue": "€15.00M",
-          "relativeUrl": "/lionel-messi/profil/spieler/28003",
-          "ranks": {
-            "fr": 1
-          }
-        },
-        {
-          "tmId": "34130",
-          "name": "Tom Heaton",
-          "normName": "tom heaton",
-          "marketValue": "€100.00K",
-          "relativeUrl": "/tom-heaton/profil/spieler/34130",
-          "ranks": {
-            "fr": 2
-          }
-        },
-        {
-          "tmId": "167329",
-          "name": "Alassane Pléa",
-          "normName": "alassane plea",
-          "marketValue": "€2.50M",
-          "relativeUrl": "/alassane-plea/profil/spieler/167329",
-          "ranks": {
-            "fr": 3
-          }
-        },
-        {
-          "tmId": "315110",
-          "name": "Karl Toko Ekambi",
-          "normName": "karl toko ekambi",
-          "marketValue": "€1.20M",
-          "relativeUrl": "/karl-toko-ekambi/profil/spieler/315110",
-          "ranks": {
-            "fr": 5
-          }
-        },
-        {
-          "tmId": "463665",
-          "name": "Oumar Solet",
-          "normName": "oumar solet",
-          "marketValue": "€20.00M",
-          "relativeUrl": "/oumar-solet/profil/spieler/463665",
-          "ranks": {
-            "fr": 8
-          }
-        },
-        {
-          "tmId": "74768",
-          "name": "Adlène Guédioura",
-          "normName": "adlene guedioura",
-          "marketValue": "€0.00",
-          "relativeUrl": "/adlene-guedioura/profil/spieler/74768",
-          "ranks": {
-            "fr": 10
-          }
-        },
-        {
-          "tmId": "404715",
-          "name": "Tim Waterink",
-          "normName": "tim waterink",
-          "marketValue": null,
-          "relativeUrl": "/tim-waterink/profil/spieler/404715",
-          "ranks": {
-            "nl": 1
-          }
-        },
-        {
-          "tmId": "467720",
-          "name": "Youssoufa Moukoko",
-          "normName": "youssoufa moukoko",
-          "marketValue": "€4.00M",
-          "relativeUrl": "/youssoufa-moukoko/profil/spieler/467720",
-          "ranks": {
-            "nl": 2
-          }
-        },
-        {
-          "tmId": "412954",
-          "name": "Vicente Besuijen",
-          "normName": "vicente besuijen",
-          "marketValue": "€250.00K",
-          "relativeUrl": "/vicente-besuijen/profil/spieler/412954",
-          "ranks": {
-            "nl": 3
-          }
-        },
-        {
-          "tmId": "342152",
-          "name": "Roberts Uldriķis",
-          "normName": "roberts uldrikis",
-          "marketValue": "€500.00K",
-          "relativeUrl": "/roberts-uldrikis/profil/spieler/342152",
-          "ranks": {
-            "nl": 4
-          }
-        },
-        {
-          "tmId": "294632",
-          "name": "Lenny Macnack",
-          "normName": "lenny macnack",
-          "marketValue": null,
-          "relativeUrl": "/lenny-macnack/profil/spieler/294632",
-          "ranks": {
-            "nl": 5
-          }
-        },
-        {
-          "tmId": "350193",
-          "name": "Dennis van der Heijden",
-          "normName": "dennis van der heijden",
-          "marketValue": "€0.00",
-          "relativeUrl": "/dennis-van-der-heijden/profil/spieler/350193",
-          "ranks": {
-            "nl": 6
-          }
-        },
-        {
-          "tmId": "25862",
-          "name": "Ricardo",
-          "normName": "ricardo",
-          "marketValue": "€0.00",
-          "relativeUrl": "/ricardo/profil/spieler/25862",
-          "ranks": {
-            "nl": 7
-          }
-        },
-        {
-          "tmId": "87000",
-          "name": "Arafat Djako",
-          "normName": "arafat djako",
-          "marketValue": "€0.00",
-          "relativeUrl": "/arafat-djako/profil/spieler/87000",
-          "ranks": {
-            "nl": 9
-          }
-        },
-        {
-          "tmId": "14118",
-          "name": "Márcio Abreu",
-          "normName": "marcio abreu",
-          "marketValue": "€0.00",
-          "relativeUrl": "/marcio-abreu/profil/spieler/14118",
-          "ranks": {
-            "nl": 10
-          }
-        },
-        {
-          "tmId": "181547",
-          "name": "Gonçalo Paciência",
-          "normName": "goncalo paciencia",
-          "marketValue": "€700.00K",
-          "relativeUrl": "/goncalo-paciencia/profil/spieler/181547",
-          "ranks": {
-            "us": 1
-          }
-        },
-        {
-          "tmId": "368942",
-          "name": "Alexandru Matan",
-          "normName": "alexandru matan",
-          "marketValue": "€1.80M",
-          "relativeUrl": "/alexandru-matan/profil/spieler/368942",
-          "ranks": {
-            "us": 2
-          }
-        },
-        {
-          "tmId": "459463",
-          "name": "Cucho Hernández",
-          "normName": "cucho hernandez",
-          "marketValue": "€18.00M",
-          "relativeUrl": "/cucho-hernandez/profil/spieler/459463",
-          "ranks": {
-            "us": 4
-          }
-        },
-        {
-          "tmId": "1191154",
-          "name": "Ibrahima Ba",
-          "normName": "ibrahima ba",
-          "marketValue": "€20.00M",
-          "relativeUrl": "/ibrahima-ba/profil/spieler/1191154",
-          "ranks": {
-            "us": 5
-          }
-        },
-        {
-          "tmId": "77710",
-          "name": "Necip Uysal",
-          "normName": "necip uysal",
-          "marketValue": "€0.00",
-          "relativeUrl": "/necip-uysal/profil/spieler/77710",
-          "ranks": {
-            "us": 6
-          }
-        },
-        {
-          "tmId": "147318",
-          "name": "Tomás Lanzini",
-          "normName": "tomas lanzini",
-          "marketValue": "€0.00",
-          "relativeUrl": "/tomas-lanzini/profil/spieler/147318",
-          "ranks": {
-            "us": 7
-          }
-        },
-        {
-          "tmId": "348795",
-          "name": "Giovani Lo Celso",
-          "normName": "giovani lo celso",
-          "marketValue": "€7.00M",
-          "relativeUrl": "/giovani-lo-celso/profil/spieler/348795",
-          "ranks": {
-            "us": 8
-          }
-        },
-        {
-          "tmId": "5782",
-          "name": "Emre Belözoğlu",
-          "normName": "emre belozoglu",
-          "marketValue": "€0.00",
-          "relativeUrl": "/emre-beloezoglu/profil/spieler/5782",
-          "ranks": {
-            "us": 9
-          }
-        },
-        {
-          "tmId": "960943",
-          "name": "Adin Licina",
-          "normName": "adin licina",
-          "marketValue": "€10.00M",
-          "relativeUrl": "/adin-licina/profil/spieler/960943",
-          "ranks": {
-            "it": 1
-          }
-        },
-        {
-          "tmId": "1004723",
-          "name": "Fellipe Jack",
-          "normName": "fellipe jack",
-          "marketValue": "€2.50M",
-          "relativeUrl": "/fellipe-jack/profil/spieler/1004723",
-          "ranks": {
-            "it": 3
-          }
-        },
-        {
-          "tmId": "908768",
-          "name": "Tommaso Berti",
-          "normName": "tommaso berti",
-          "marketValue": "€4.00M",
-          "relativeUrl": "/tommaso-berti/profil/spieler/908768",
-          "ranks": {
-            "it": 4
-          }
-        },
-        {
-          "tmId": "163222",
-          "name": "Grégoire Defrel",
-          "normName": "gregoire defrel",
-          "marketValue": "€200.00K",
-          "relativeUrl": "/gregoire-defrel/profil/spieler/163222",
-          "ranks": {
-            "it": 5
-          }
-        },
-        {
-          "tmId": "971570",
-          "name": "Endrick",
-          "normName": "endrick",
-          "marketValue": "€40.00M",
-          "relativeUrl": "/endrick/profil/spieler/971570",
-          "ranks": {
-            "it": 6
-          }
-        },
-        {
-          "tmId": "729536",
-          "name": "Federico Agazzi",
-          "normName": "federico agazzi",
-          "marketValue": "€500.00K",
-          "relativeUrl": "/federico-agazzi/profil/spieler/729536",
-          "ranks": {
-            "it": 7
-          }
-        },
-        {
-          "tmId": "406040",
-          "name": "Ademola Lookman",
-          "normName": "ademola lookman",
-          "marketValue": "€40.00M",
-          "relativeUrl": "/ademola-lookman/profil/spieler/406040",
-          "ranks": {
-            "it": 8
-          }
-        },
-        {
-          "tmId": "76110",
-          "name": "Simone Guerra",
-          "normName": "simone guerra",
-          "marketValue": "€125.00K",
-          "relativeUrl": "/simone-guerra/profil/spieler/76110",
-          "ranks": {
-            "it": 9
-          }
-        },
-        {
-          "tmId": "1086619",
-          "name": "Giovanni Leoni",
-          "normName": "giovanni leoni",
-          "marketValue": "€25.00M",
-          "relativeUrl": "/giovanni-leoni/profil/spieler/1086619",
-          "ranks": {
-            "it": 10
-          }
-        },
-        {
-          "tmId": "4276",
-          "name": "Carlos Tévez",
-          "normName": "carlos tevez",
-          "marketValue": "€0.00",
-          "relativeUrl": "/carlos-tevez/profil/spieler/4276",
-          "ranks": {
-            "es": 1
-          }
-        },
-        {
-          "tmId": "1228194",
-          "name": "Álvaro Montoro",
-          "normName": "alvaro montoro",
-          "marketValue": "€14.00M",
-          "relativeUrl": "/alvaro-montoro/profil/spieler/1228194",
-          "ranks": {
-            "es": 3
-          }
-        },
-        {
-          "tmId": "217111",
-          "name": "Hakim Ziyech",
-          "normName": "hakim ziyech",
-          "marketValue": "€2.20M",
-          "relativeUrl": "/hakim-ziyech/profil/spieler/217111",
-          "ranks": {
-            "es": 4
-          }
-        },
-        {
-          "tmId": "808509",
-          "name": "Danilo",
-          "normName": "danilo",
-          "marketValue": "€32.00M",
-          "relativeUrl": "/danilo/profil/spieler/808509",
-          "ranks": {
-            "es": 5
-          }
-        },
-        {
-          "tmId": "342229",
-          "name": "Kylian Mbappé",
-          "normName": "kylian mbappe",
-          "marketValue": "€200.00M",
-          "relativeUrl": "/kylian-mbappe/profil/spieler/342229",
-          "ranks": {
-            "es": 7
-          }
-        },
-        {
-          "tmId": "130301",
-          "name": "Ray Clemence",
-          "normName": "ray clemence",
-          "marketValue": null,
-          "relativeUrl": "/ray-clemence/profil/spieler/130301",
-          "ranks": {
-            "es": 8
-          }
-        },
-        {
-          "tmId": "955357",
-          "name": "Junior Kroupi",
-          "normName": "junior kroupi",
-          "marketValue": "€70.00M",
-          "relativeUrl": "/junior-kroupi/profil/spieler/955357",
-          "ranks": {
-            "es": 9
-          }
-        },
-        {
-          "tmId": "1190374",
-          "name": "Oscar Discua",
-          "normName": "oscar discua",
-          "marketValue": "€100.00K",
-          "relativeUrl": "/oscar-discua/profil/spieler/1190374",
-          "ranks": {
-            "es": 10
           }
         }
       ]
