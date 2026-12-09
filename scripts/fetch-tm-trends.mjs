@@ -3,9 +3,86 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const TM_DOMAINS = ['com', 'co.uk', 'us', 'de', 'fr', 'es', 'it', 'nl'];
+const GT_GEOS = ['GB', 'US', 'DE', 'FR', 'ES', 'IT', 'CA', 'AU'];
 const HISTORY_WINDOW_MS = 36 * 60 * 60 * 1000;
 const DEDUP_WINDOW_MS = 10 * 60 * 1000;
 const MAX_SNAPSHOTS = 60;
+
+function decodeXmlEntities(str) {
+  if (!str || typeof str !== 'string') return '';
+  return str
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+    .replace(/&#x([0-9a-fA-F]+);/g, (_, hex) => String.fromCodePoint(parseInt(hex, 16)))
+    .replace(/&#(\d+);/g, (_, dec) => String.fromCodePoint(parseInt(dec, 10)))
+    .replace(/&apos;/g, "'")
+    .replace(/&quot;/g, '"')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&')
+    .trim();
+}
+
+function parseApproxTraffic(text) {
+  if (!text || typeof text !== 'string') return 0;
+  const cleaned = text.replace(/,/g, '').trim().toUpperCase();
+  const match = cleaned.match(/(\d+(?:\.\d+)?)\s*([KM])?/);
+  if (!match) return 0;
+  const num = parseFloat(match[1]);
+  if (!Number.isFinite(num)) return 0;
+  if (match[2] === 'M') return Math.round(num * 1000000);
+  if (match[2] === 'K') return Math.round(num * 1000);
+  return Math.round(num);
+}
+
+function extractTagValue(block, tagName) {
+  const re = new RegExp(`<${tagName}(?:\\s[^>]*)?>([\\s\\S]*?)<\\/${tagName}>`, 'i');
+  const m = block.match(re);
+  return m ? decodeXmlEntities(m[1]) : '';
+}
+
+function parseGoogleTrendsRss(xml, geo) {
+  if (!xml || typeof xml !== 'string') return [];
+  const items = [];
+  const itemMatches = xml.match(/<item>[\s\S]*?<\/item>/gi) || [];
+  for (const block of itemMatches) {
+    const query = extractTagValue(block, 'title');
+    const normQuery = normalizeSearchText(query);
+    if (!query || !normQuery) continue;
+    const trafficText = extractTagValue(block, 'ht:approx_traffic') || '0+';
+    const trafficNum = parseApproxTraffic(trafficText);
+    const headlines = [];
+    const newsBlocks = block.match(/<ht:news_item>[\s\S]*?<\/ht:news_item>/gi) || [];
+    for (const nb of newsBlocks) {
+      const title = extractTagValue(nb, 'ht:news_item_title');
+      if (title && !headlines.includes(title)) {
+        headlines.push(title);
+        if (headlines.length >= 2) break;
+      }
+    }
+    items.push({ query, normQuery, trafficText, trafficNum, geo, headlines });
+    if (items.length >= 20) break;
+  }
+  return items;
+}
+
+async function fetchGoogleTrendsSnapshot() {
+  const all = [];
+  await Promise.all(
+    GT_GEOS.map(async (geo) => {
+      try {
+        const res = await fetch(`https://trends.google.com/trending/rss?geo=${encodeURIComponent(geo)}`, {
+          headers: { 'User-Agent': HEADERS['User-Agent'] },
+        });
+        if (!res.ok) return;
+        const xml = await res.text();
+        all.push(...parseGoogleTrendsRss(xml, geo));
+      } catch {
+        // Ignore single geo RSS failure
+      }
+    })
+  );
+  return all;
+}
 
 const HEADERS = {
   'User-Agent':
@@ -177,7 +254,13 @@ async function main() {
     // Missing or fresh file
   }
 
-  const { snapshot, successDomains } = await fetchLiveSnapshot();
+  const [{ snapshot, successDomains }, googleTrends] = await Promise.all([
+    fetchLiveSnapshot(),
+    fetchGoogleTrendsSnapshot().catch(() => []),
+  ]);
+  if (googleTrends.length > 0) {
+    snapshot.googleTrends = googleTrends;
+  }
   const nextHistory = mergeHistory(existing.snapshots, snapshot, snapshot.ts);
 
   console.log(
@@ -185,6 +268,7 @@ async function main() {
       dryRun,
       successDomains,
       capturedPlayers: snapshot.players.length,
+      capturedGoogleTrends: googleTrends.length,
       totalSnapshots: nextHistory.snapshots.length,
       sampleTop5: snapshot.players.slice(0, 5).map((p) => `${p.name} (${p.marketValue || 'n/a'})`),
     })
