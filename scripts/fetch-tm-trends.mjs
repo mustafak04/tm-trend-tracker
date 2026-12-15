@@ -238,6 +238,91 @@ function mergeHistory(existingSnapshots, newSnapshot, nowMs = Date.now()) {
   };
 }
 
+function stripTags(str) {
+  return decodeXmlEntities(String(str || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim());
+}
+
+const REDDIT_NOISE_TITLE_RE =
+  /\b(daily discussion|free talk|match thread|post[- ]match thread|pre[- ]match thread|line-?up|starting xi|monday moaning|tactics tuesday)\b/i;
+const REDDIT_CLIP_TITLE_RE =
+  /great goal|great assist|great skill|great save|solo goal|nutmeg|bicycle|volley|free kick|rabona|overhead|backheel|curler|screamer|\bvs\b|\bhighlights\b|\[\d+\]\s*-\s*\d+|\d+\s*-\s*\[\d+\]/i;
+
+async function fetchRedditSoccerSnapshot() {
+  try {
+    const res = await fetch('https://www.reddit.com/r/soccer/top.json?t=day&limit=50&raw_json=1', {
+      headers: { 'User-Agent': HEADERS['User-Agent'], Accept: 'application/json' },
+    });
+    if (res.ok) {
+      const json = await res.json();
+      const children = json?.data?.children;
+      if (Array.isArray(children) && children.length > 0) {
+        const posts = [];
+        for (const child of children) {
+          const d = child?.data;
+          if (!d || d.stickied) continue;
+          const title = typeof d.title === 'string' ? decodeXmlEntities(d.title) : '';
+          const normTitle = normalizeSearchText(title);
+          if (!title || !normTitle || REDDIT_NOISE_TITLE_RE.test(title)) continue;
+          const permalink = typeof d.permalink === 'string' ? d.permalink : '';
+          const rawUrl = permalink
+            ? `https://www.reddit.com${permalink.startsWith('/') ? permalink : `/${permalink}`}`
+            : typeof d.url === 'string'
+              ? d.url
+              : '';
+          const flair = String(d.link_flair_text || '');
+          posts.push({
+            id: String(d.id || normTitle).slice(0, 40),
+            title: title.slice(0, 180),
+            normTitle,
+            score: Math.max(0, Math.round(Number(d.score) || 0)),
+            comments: Math.max(0, Math.round(Number(d.num_comments) || 0)),
+            createdUtc: Number(d.created_utc) || 0,
+            url: /^https:\/\//i.test(rawUrl) ? rawUrl : '',
+            isClip: REDDIT_CLIP_TITLE_RE.test(title) || /media|highlight|mirror|goal|clip/i.test(flair),
+          });
+          if (posts.length >= 45) break;
+        }
+        if (posts.length > 0) return posts;
+      }
+    }
+  } catch {
+    // Fallback to RSS below
+  }
+
+  try {
+    const rssRes = await fetch('https://www.reddit.com/r/soccer/hot.rss?limit=40', {
+      headers: { 'User-Agent': HEADERS['User-Agent'] },
+    });
+    if (!rssRes.ok) return [];
+    const xml = await rssRes.text();
+    const entries = xml.match(/<entry>[\s\S]*?<\/entry>/gi) || [];
+    const posts = [];
+    for (const block of entries) {
+      const title = stripTags(extractTagValue(block, 'title'));
+      const normTitle = normalizeSearchText(title);
+      if (!title || !normTitle || REDDIT_NOISE_TITLE_RE.test(title)) continue;
+      const linkMatch = block.match(/<link[^>]*href="([^"]+)"/i);
+      const rawUrl = linkMatch ? decodeXmlEntities(linkMatch[1]) : '';
+      const updatedStr = extractTagValue(block, 'updated') || extractTagValue(block, 'published');
+      const parsedMs = updatedStr ? Date.parse(updatedStr) : NaN;
+      posts.push({
+        id: String(extractTagValue(block, 'id') || rawUrl || normTitle).slice(0, 60),
+        title: title.slice(0, 180),
+        normTitle,
+        score: 0,
+        comments: 0,
+        createdUtc: Number.isFinite(parsedMs) ? Math.round(parsedMs / 1000) : 0,
+        url: /^https:\/\//i.test(rawUrl) ? rawUrl : '',
+        isClip: REDDIT_CLIP_TITLE_RE.test(title),
+      });
+      if (posts.length >= 45) break;
+    }
+    return posts;
+  } catch {
+    return [];
+  }
+}
+
 async function main() {
   const dryRun = process.argv.includes('--dry-run');
   const scriptDir = path.dirname(fileURLToPath(import.meta.url));
@@ -254,12 +339,16 @@ async function main() {
     // Missing or fresh file
   }
 
-  const [{ snapshot, successDomains }, googleTrends] = await Promise.all([
+  const [{ snapshot, successDomains }, googleTrends, redditPosts] = await Promise.all([
     fetchLiveSnapshot(),
     fetchGoogleTrendsSnapshot().catch(() => []),
+    fetchRedditSoccerSnapshot().catch(() => []),
   ]);
   if (googleTrends.length > 0) {
     snapshot.googleTrends = googleTrends;
+  }
+  if (redditPosts.length > 0) {
+    snapshot.redditPosts = redditPosts;
   }
   const nextHistory = mergeHistory(existing.snapshots, snapshot, snapshot.ts);
 
@@ -269,6 +358,7 @@ async function main() {
       successDomains,
       capturedPlayers: snapshot.players.length,
       capturedGoogleTrends: googleTrends.length,
+      capturedRedditPosts: redditPosts.length,
       totalSnapshots: nextHistory.snapshots.length,
       sampleTop5: snapshot.players.slice(0, 5).map((p) => `${p.name} (${p.marketValue || 'n/a'})`),
     })
