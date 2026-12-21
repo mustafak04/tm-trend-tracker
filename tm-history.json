@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": 1797818471069,
+  "updatedAt": 1797818501998,
   "snapshots": [
     {
-      "ts": 1797818471069,
+      "ts": 1797818501998,
       "source": "cloud",
       "players": [
         {
@@ -13,24 +13,11 @@
           "marketValue": "€0.00",
           "relativeUrl": "/carlos-tevez/profil/spieler/4276",
           "ranks": {
-            "co.uk": 1,
             "com": 1,
+            "co.uk": 1,
             "us": 4,
             "es": 1,
             "it": 10
-          }
-        },
-        {
-          "tmId": "8198",
-          "name": "Cristiano  Ronaldo",
-          "normName": "cristiano ronaldo",
-          "marketValue": "€10.00M",
-          "relativeUrl": "/cristiano-ronaldo/profil/spieler/8198",
-          "ranks": {
-            "co.uk": 2,
-            "com": 3,
-            "es": 8,
-            "fr": 1
           }
         },
         {
@@ -40,21 +27,24 @@
           "marketValue": "€200.00M",
           "relativeUrl": "/kylian-mbappe/profil/spieler/342229",
           "ranks": {
-            "co.uk": 3,
             "com": 2,
+            "co.uk": 3,
             "de": 2,
-            "es": 6,
-            "fr": 2
+            "fr": 2,
+            "es": 6
           }
         },
         {
-          "tmId": "28021",
-          "name": "Samir Handanovič",
-          "normName": "samir handanovic",
-          "marketValue": "€0.00",
-          "relativeUrl": "/samir-handanovic/profil/spieler/28021",
+          "tmId": "8198",
+          "name": "Cristiano  Ronaldo",
+          "normName": "cristiano ronaldo",
+          "marketValue": "€10.00M",
+          "relativeUrl": "/cristiano-ronaldo/profil/spieler/8198",
           "ranks": {
-            "co.uk": 4
+            "com": 3,
+            "co.uk": 2,
+            "fr": 1,
+            "es": 8
           }
         },
         {
@@ -64,11 +54,11 @@
           "marketValue": "€70.00M",
           "relativeUrl": "/raphinha/profil/spieler/411295",
           "ranks": {
-            "co.uk": 5,
             "com": 4,
+            "co.uk": 5,
             "de": 6,
-            "es": 7,
             "fr": 9,
+            "es": 7,
             "it": 8,
             "nl": 4
           }
@@ -80,8 +70,8 @@
           "marketValue": null,
           "relativeUrl": "/johan-cruyff/profil/spieler/8021",
           "ranks": {
-            "co.uk": 6,
-            "com": 5
+            "com": 5,
+            "co.uk": 6
           }
         },
         {
@@ -91,41 +81,8 @@
           "marketValue": "€220.00M",
           "relativeUrl": "/erling-haaland/profil/spieler/418560",
           "ranks": {
-            "co.uk": 7,
-            "com": 6
-          }
-        },
-        {
-          "tmId": "861410",
-          "name": "Arda Güler",
-          "normName": "arda guler",
-          "marketValue": "€120.00M",
-          "relativeUrl": "/arda-gueler/profil/spieler/861410",
-          "ranks": {
-            "co.uk": 8,
-            "de": 3
-          }
-        },
-        {
-          "tmId": "309400",
-          "name": "Kai Havertz",
-          "normName": "kai havertz",
-          "marketValue": "€60.00M",
-          "relativeUrl": "/kai-havertz/profil/spieler/309400",
-          "ranks": {
-            "co.uk": 9
-          }
-        },
-        {
-          "tmId": "581678",
-          "name": "Jude Bellingham",
-          "normName": "jude bellingham",
-          "marketValue": "€200.00M",
-          "relativeUrl": "/jude-bellingham/profil/spieler/581678",
-          "ranks": {
-            "co.uk": 10,
-            "com": 10,
-            "us": 5
+            "com": 6,
+            "co.uk": 7
           }
         },
         {
@@ -159,6 +116,49 @@
           "ranks": {
             "com": 9,
             "fr": 7
+          }
+        },
+        {
+          "tmId": "581678",
+          "name": "Jude Bellingham",
+          "normName": "jude bellingham",
+          "marketValue": "€200.00M",
+          "relativeUrl": "/jude-bellingham/profil/spieler/581678",
+          "ranks": {
+            "com": 10,
+            "co.uk": 10,
+            "us": 5
+          }
+        },
+        {
+          "tmId": "28021",
+          "name": "Samir Handanovič",
+          "normName": "samir handanovic",
+          "marketValue": "€0.00",
+          "relativeUrl": "/samir-handanovic/profil/spieler/28021",
+          "ranks": {
+            "co.uk": 4
+          }
+        },
+        {
+          "tmId": "861410",
+          "name": "Arda Güler",
+          "normName": "arda guler",
+          "marketValue": "€120.00M",
+          "relativeUrl": "/arda-gueler/profil/spieler/861410",
+          "ranks": {
+            "co.uk": 8,
+            "de": 3
+          }
+        },
+        {
+          "tmId": "309400",
+          "name": "Kai Havertz",
+          "normName": "kai havertz",
+          "marketValue": "€60.00M",
+          "relativeUrl": "/kai-havertz/profil/spieler/309400",
+          "ranks": {
+            "co.uk": 9
           }
         },
         {
@@ -302,6 +302,56 @@
           }
         },
         {
+          "tmId": "418659",
+          "name": "Amine Gouiri",
+          "normName": "amine gouiri",
+          "marketValue": "€40.00M",
+          "relativeUrl": "/amine-gouiri/profil/spieler/418659",
+          "ranks": {
+            "fr": 3
+          }
+        },
+        {
+          "tmId": "357565",
+          "name": "Rodri",
+          "normName": "rodri",
+          "marketValue": "€60.00M",
+          "relativeUrl": "/rodri/profil/spieler/357565",
+          "ranks": {
+            "fr": 4
+          }
+        },
+        {
+          "tmId": "1153105",
+          "name": "Yassir Zabiri",
+          "normName": "yassir zabiri",
+          "marketValue": "€40.00M",
+          "relativeUrl": "/yassir-zabiri/profil/spieler/1153105",
+          "ranks": {
+            "fr": 5
+          }
+        },
+        {
+          "tmId": "127193",
+          "name": "Marco Rosenfelder",
+          "normName": "marco rosenfelder",
+          "marketValue": "€0.00",
+          "relativeUrl": "/marco-rosenfelder/profil/spieler/127193",
+          "ranks": {
+            "fr": 6
+          }
+        },
+        {
+          "tmId": "190333",
+          "name": "Farès Bahlouli",
+          "normName": "fares bahlouli",
+          "marketValue": "€225.00K",
+          "relativeUrl": "/fares-bahlouli/profil/spieler/190333",
+          "ranks": {
+            "fr": 10
+          }
+        },
+        {
           "tmId": "3412",
           "name": "Martín Palermo",
           "normName": "martin palermo",
@@ -359,56 +409,6 @@
           "relativeUrl": "/dario-osorio/profil/spieler/881116",
           "ranks": {
             "es": 10
-          }
-        },
-        {
-          "tmId": "418659",
-          "name": "Amine Gouiri",
-          "normName": "amine gouiri",
-          "marketValue": "€40.00M",
-          "relativeUrl": "/amine-gouiri/profil/spieler/418659",
-          "ranks": {
-            "fr": 3
-          }
-        },
-        {
-          "tmId": "357565",
-          "name": "Rodri",
-          "normName": "rodri",
-          "marketValue": "€60.00M",
-          "relativeUrl": "/rodri/profil/spieler/357565",
-          "ranks": {
-            "fr": 4
-          }
-        },
-        {
-          "tmId": "1153105",
-          "name": "Yassir Zabiri",
-          "normName": "yassir zabiri",
-          "marketValue": "€40.00M",
-          "relativeUrl": "/yassir-zabiri/profil/spieler/1153105",
-          "ranks": {
-            "fr": 5
-          }
-        },
-        {
-          "tmId": "127193",
-          "name": "Marco Rosenfelder",
-          "normName": "marco rosenfelder",
-          "marketValue": "€0.00",
-          "relativeUrl": "/marco-rosenfelder/profil/spieler/127193",
-          "ranks": {
-            "fr": 6
-          }
-        },
-        {
-          "tmId": "190333",
-          "name": "Farès Bahlouli",
-          "normName": "fares bahlouli",
-          "marketValue": "€225.00K",
-          "relativeUrl": "/fares-bahlouli/profil/spieler/190333",
-          "ranks": {
-            "fr": 10
           }
         },
         {
@@ -694,332 +694,113 @@
           ]
         },
         {
-          "query": "neuromancer apple tv",
-          "normQuery": "neuromancer apple tv",
-          "trafficText": "1000+",
-          "trafficNum": 1000,
-          "geo": "US",
+          "query": "dallas cowboys standings",
+          "normQuery": "dallas cowboys standings",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "AU",
           "headlines": [
-            "Everything Coming To Apple TV In January 2027: Full List Of Movies & TV Shows",
-            "Apple TV January 2027 Schedule Announced"
+            "Source: Cowboys' George Pickens benched for 1st series for disciplinary reasons",
+            "Cowboys WR George Pickens benched for opening series vs. Rams"
           ]
         },
         {
-          "query": "jordan mason",
-          "normQuery": "jordan mason",
-          "trafficText": "1000+",
-          "trafficNum": 1000,
-          "geo": "US",
-          "headlines": [
-            "Fantasy Football Week 15 Start ‘Em, Sit ‘Em: Sean Tucker vs. Jaylen Warren",
-            "Who Should I Start for Week 15? Jordan Mason, Aaron Jones Sr., Jordan Addison, Jahmyr Gibbs, Myles Price, Amon-Ra St. Brown, Justin Jefferson, Isaac TeSlaa, Tai Felton, Jacob Saylors"
-          ]
-        },
-        {
-          "query": "devin white",
-          "normQuery": "devin white",
+          "query": "ai cyberattacks australian banking sector",
+          "normQuery": "ai cyberattacks australian banking sector",
           "trafficText": "200+",
           "trafficNum": 200,
-          "geo": "US",
+          "geo": "AU",
           "headlines": [
-            "Lions DC Reveals Dual Role for ‘Unbelievable’ Addition"
+            "Cybersecurity threats to hit productivity, inflation",
+            "Australians urged to only 'buy what you need' amid rise in cyber attacks"
           ]
         },
         {
-          "query": "michelle pfeiffer",
-          "normQuery": "michelle pfeiffer",
+          "query": "james tedesco roosters contract extension",
+          "normQuery": "james tedesco roosters contract extension",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "AU",
+          "headlines": [
+            "Roosters captain Tedesco signs contract extension",
+            "Immediate release granted as unsettled co-captain's new club revealed; Teddy’s HUGE Roosters update"
+          ]
+        },
+        {
+          "query": "rylan gray",
+          "normQuery": "rylan gray",
           "trafficText": "200+",
           "trafficNum": 200,
-          "geo": "US",
+          "geo": "AU",
           "headlines": [
-            "Michelle Pfeiffer Movies and TV Shows: The Madison and More",
-            "Michelle Pfeiffer Earns Two Golden Globe Nominations for 2027"
+            "Rylan Gray breaks silence on shock DJR sacking",
+            "Johnson: Reynolds can perform with the 'right people'"
           ]
         },
         {
-          "query": "kirk cousins",
-          "normQuery": "kirk cousins",
-          "trafficText": "10000+",
-          "trafficNum": 10000,
-          "geo": "US",
-          "headlines": [
-            "Kirk Cousins has a 117.5 career passer rating vs. the Lions",
-            "Vikings QB Kirk Cousins is 'familiar foe' to Lions but presents new challenge"
-          ]
-        },
-        {
-          "query": "detroit lions vs minnesota vikings match player stats",
-          "normQuery": "detroit lions vs minnesota vikings match player stats",
-          "trafficText": "5000+",
-          "trafficNum": 5000,
-          "geo": "US",
-          "headlines": [
-            "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
-            "Lions vs. Vikings score, live updates: Jahmyr Gibbs returns from ankle injury for big-time NFC North showdown on 'Sunday Night Football'"
-          ]
-        },
-        {
-          "query": "niu vs iowa",
-          "normQuery": "niu vs iowa",
-          "trafficText": "2000+",
-          "trafficNum": 2000,
-          "geo": "US",
-          "headlines": [
-            "Where to watch Iowa women's basketball vs. Northern Illinois today",
-            "Iowa Women's Basketball Tip Time Preview: Northern Illinois Huskies"
-          ]
-        },
-        {
-          "query": "bobby wagner",
-          "normQuery": "bobby wagner",
-          "trafficText": "2000+",
-          "trafficNum": 2000,
-          "geo": "US",
-          "headlines": [
-            "Inside Lions LB Bobby Wagner's pickup games with ex-NBAers Isaiah Thomas and Jamal Crawford",
-            "Bobby Wagner's Pickup Games with Jamal Crawford, Isaiah Thomas Revealed After NFL Return with Lions"
-          ]
-        },
-        {
-          "query": "kyler murray",
-          "normQuery": "kyler murray",
+          "query": "adelaide weather",
+          "normQuery": "adelaide weather",
           "trafficText": "500+",
           "trafficNum": 500,
-          "geo": "US",
+          "geo": "AU",
           "headlines": [
-            "USC commit Trey Wright breaks Kyler Murray's single-season record",
-            "2028 QB Trey Wright discusses record breaking season, commitment status following stellar state championship"
+            "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+            "Record hot night ahead of strong winds that could ground fire aircraft"
           ]
         },
         {
-          "query": "jared goff wife",
-          "normQuery": "jared goff wife",
+          "query": "josh frydenberg",
+          "normQuery": "josh frydenberg",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "AU",
+          "headlines": [
+            "Jewish leader challenges Coalition over opposition to hate speech laws",
+            "Royal commission key guide for anti-Semitism reforms"
+          ]
+        },
+        {
+          "query": "house",
+          "normQuery": "house",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "AU",
+          "headlines": [
+            "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+            "U.S. Senate passes export-control legislation amid Nvidia concerns"
+          ]
+        },
+        {
+          "query": "queen mary of denmark",
+          "normQuery": "queen mary of denmark",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "AU",
+          "headlines": [
+            "Queen Mary's tender Christmas moment with Crown Prince Christian delights fans",
+            "Queen Mary of Denmark shares behind-the-scenes family photos of the royal family decorating their Christmas tree"
+          ]
+        },
+        {
+          "query": "vikings vs lions",
+          "normQuery": "vikings vs lions",
           "trafficText": "500+",
           "trafficNum": 500,
-          "geo": "US",
+          "geo": "AU",
           "headlines": [
-            "Jared Goff Wife: Model Christen Harper Shared Sports Illustrated Swimsuit Video",
-            "Jared Goff's Wife Christen Harper Shares a Family Update for the Holidays"
+            "Lions at Vikings: How to watch, listen and follow",
+            "Lions-Vikings betting preview: Tips, analysis and our top prop plays"
           ]
         },
         {
-          "query": "jonah hill",
-          "normQuery": "jonah hill",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "CA",
-          "headlines": [
-            "A Lil Wayne Biopic by A24 Is Being Produced by Jonah Hill",
-            "Lil Wayne biopic in the works at A24, CultureCrave reports"
-          ]
-        },
-        {
-          "query": "avalanche canada",
-          "normQuery": "avalanche canada",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "CA",
-          "headlines": [
-            "Alberta boy dies after avalanche during B.C. snowmobiling trip",
-            "Alberta teen killed in avalanche while snowmobiling with father near Golden, B.C."
-          ]
-        },
-        {
-          "query": "kirk cousins",
-          "normQuery": "kirk cousins",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "CA",
-          "headlines": [
-            "The Vikings got Kirk Cousins for games like SNF vs. Lions",
-            "Week 15 Sunday Night Football DFS Showdown Strategies: Kirk Cousins is the Pick at Captain"
-          ]
-        },
-        {
-          "query": "bobby wagner",
-          "normQuery": "bobby wagner",
+          "query": "gary o'neil fired 2026",
+          "normQuery": "gary o neil fired 2026",
           "trafficText": "200+",
           "trafficNum": 200,
-          "geo": "CA",
+          "geo": "AU",
           "headlines": [
-            "DJ Moore's best plays from 2-TD, 113-yard game vs. Bears Week 15",
-            "DJ Moore snags two TDs in Week 15"
-          ]
-        },
-        {
-          "query": "matthew savoie",
-          "normQuery": "matthew savoie",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "CA",
-          "headlines": [
-            "What can NHL comparables tell us about what to expect from Matt Savoie’s sophomore season?",
-            "RELEASE: Oilers recall Matt Savoie from Bakersfield"
-          ]
-        },
-        {
-          "query": "the night before",
-          "normQuery": "the night before",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "CA",
-          "headlines": [
-            "The Night Before Streams on STARZ in the United States",
-            "STARZ Streams The Night Before in the US"
-          ]
-        },
-        {
-          "query": "lions",
-          "normQuery": "lions",
-          "trafficText": "1000+",
-          "trafficNum": 1000,
-          "geo": "CA",
-          "headlines": [
-            "NFL Week 15 preview: Lions, Vikings meet in pivotal NFC North clash",
-            "5 things to watch: Lions at Vikings"
-          ]
-        },
-        {
-          "query": "colorado avalanche",
-          "normQuery": "colorado avalanche",
-          "trafficText": "1000+",
-          "trafficNum": 1000,
-          "geo": "CA",
-          "headlines": [
-            "SEA@COL: MacKinnon scores PPG against Philipp Grubauer",
-            "Nathan MacKinnon returns to Avalanche lineup ahead of schedule"
-          ]
-        },
-        {
-          "query": "iihf world juniors",
-          "normQuery": "iihf world juniors",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "CA",
-          "headlines": [
-            "Kraken prospect Reid named U.S. captain for World Juniors",
-            "Kraken’s Chase Reid named captain of 2027 U.S. World Junior team"
-          ]
-        },
-        {
-          "query": "new zealand vs australia",
-          "normQuery": "new zealand vs australia",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "CA",
-          "headlines": [
-            "Australia v New Zealand: second men’s Test, day five – live",
-            "LIVE BLOG: Head, Renshaw make positive start in big chase"
-          ]
-        },
-        {
-          "query": "bucks - warriors",
-          "normQuery": "bucks warriors",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "ES",
-          "headlines": [
-            "Warriors vs Bucks LIVE, Score Updates, Stats and NBA Play-by-Play (30-32)",
-            "Luke Kennard (back) upgraded to available Sunday"
-          ]
-        },
-        {
-          "query": "chris evans",
-          "normQuery": "chris evans",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "ES",
-          "headlines": [
-            "2 Years Later, Chris Evans’ $250 Million Fantasy Adventure Is Winning on Prime Video",
-            "Dwayne Johnson and Chris Evans' 'Red One' Sequel Gets Update From Director & Producer"
-          ]
-        },
-        {
-          "query": "pelicans - spurs",
-          "normQuery": "pelicans spurs",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "ES",
-          "headlines": [
-            "New Orleans Pelicans vs San Antonio Spurs: preview, predictions and stats",
-            "Eintracht Frankfurt vs. Gentle Mates: Total Maps"
-          ]
-        },
-        {
-          "query": "pipi estrada",
-          "normQuery": "pipi estrada",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "ES",
-          "headlines": [
-            "Gianmarco Onestini, la excepción con la que 'GH VIP 9' salda una deuda pendiente con la audiencia",
-            "Estos son los nominados de 'GH VIP 9' que se juegan la salida esta semana: Nochebuena adelanta el adiós"
-          ]
-        },
-        {
-          "query": "hawks - thunder",
-          "normQuery": "hawks thunder",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "ES",
-          "headlines": [
-            "Hawks - Thunder LIVE. NBA latest updates",
-            "Atlanta Hawks, Oklahoma City Thunder meet in non-conference showdown | Watch on ANF"
-          ]
-        },
-        {
-          "query": "cavaliers - jazz",
-          "normQuery": "cavaliers jazz",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "ES",
-          "headlines": [
-            "Cavaliers beat Jazz 119-115 despite Keyonte George",
-            "Our best photos from Cleveland Cavaliers vs Utah Jazz NBA game"
-          ]
-        },
-        {
-          "query": "heat - kings",
-          "normQuery": "heat kings",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "ES",
-          "headlines": [
-            "Heat provide injury update on Davion Mitchell",
-            "Andrew Wiggins (back) ruled out Sunday vs. Kings"
-          ]
-        },
-        {
-          "query": "logroño united contra fútbol club barcelona femenino",
-          "normQuery": "logrono united contra futbol club barcelona femenino",
-          "trafficText": "2000+",
-          "trafficNum": 2000,
-          "geo": "ES",
-          "headlines": [
-            "Logroño United - Barcelona de la Copa de la Reina hoy por TV, en directo y online",
-            "Martina, en el foco"
-          ]
-        },
-        {
-          "query": "sueldazo",
-          "normQuery": "sueldazo",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "ES",
-          "headlines": [
-            "Sueldazo de la ONCE: comprobar sorteo del domingo 20 de diciembre",
-            "Resultado ONCE: Comprobar Sueldazo y Super Once hoy domingo 20 de diciembre de 2026"
-          ]
-        },
-        {
-          "query": "semáforo",
-          "normQuery": "semaforo",
-          "trafficText": "1000+",
-          "trafficNum": 1000,
-          "geo": "ES",
-          "headlines": [
-            "Un conductor pierde el control de su vehículo y arranca un semáforo de la calle General Elorza de Oviedo",
-            "Un coche de alta gama choca contra un semáforo en la calle General Elorza de Oviedo sin dejar heridos"
+            "Ipswich sack Gary O'Neil as Premier League relegation fears increase",
+            "Gary O'Neil: Ipswich sack manager after just six months in charge"
           ]
         },
         {
@@ -1133,6 +914,441 @@
           ]
         },
         {
+          "query": "vikings – lions",
+          "normQuery": "vikings lions",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "DE",
+          "headlines": [
+            "Vikings vs. Lions Week 15 Game Preview",
+            "Live NFL on Sky Sports Main Event HD: full details and when it's on"
+          ]
+        },
+        {
+          "query": "vollmond dezember 2026",
+          "normQuery": "vollmond dezember 2026",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "DE",
+          "headlines": [
+            "Supermond: Größter Vollmond in der Nacht zum 24. Dezember 2026",
+            "Jahrhundertereignis an Heiligabend: Riesiger Supermond sorgt für verblüffende Täuschung"
+          ]
+        },
+        {
+          "query": "oilers – ducks",
+          "normQuery": "oilers ducks",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "DE",
+          "headlines": [
+            "Pre-Scout: Oilers in festive mood welcoming their Grinch (Ducks) before Christmas break",
+            "Best NHL Anytime Goal Scorer Picks Today for Sunday, December 20"
+          ]
+        },
+        {
+          "query": "tevez abschiedsspiel",
+          "normQuery": "tevez abschiedsspiel",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "DE",
+          "headlines": [
+            "Fußball heute live: Tevez-Abschiedsspiel – Übertragung im TV & Stream",
+            "Wo läuft Carlos Tévez’ Abschied mit Arturo Vidal als Hauptakteur im TV?"
+          ]
+        },
+        {
+          "query": "mike tyson",
+          "normQuery": "mike tyson",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "DE",
+          "headlines": [
+            "Chicago bears defensive tackle Grady Jarrett gets the sack on Buffalo Bills quarterback Josh Allen for 3-yard loss",
+            "‘From Dad to Mike Tyson:’ How Chicago woke up a monster, Josh Allen"
+          ]
+        },
+        {
+          "query": "epic games store gratis spiele",
+          "normQuery": "epic games store gratis spiele",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "DE",
+          "headlines": [
+            "Gratis-Guide: «Graveyard Keeper» ist die neue Überraschung in Epics Weihnachtsaktion – News",
+            "Epic Games Store veröffentlicht fünftes kostenloses Mystery-Game zu Weihnachten 2026"
+          ]
+        },
+        {
+          "query": "daisy ridley",
+          "normQuery": "daisy ridley",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "DE",
+          "headlines": [
+            "STAR WARS Fans Are Giving Up on Daisy Ridley’s Rey Movie After 3 Years of Waiting"
+          ]
+        },
+        {
+          "query": "kate beckinsale",
+          "normQuery": "kate beckinsale",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "DE",
+          "headlines": [
+            "‘Underworld’ star Sophia Myles claims Kate Beckinsale requested she not return for sequels",
+            "23 Years Later, ‘Underworld’ Star Officially Confirms Why She Didn’t Return for the Sequels"
+          ]
+        },
+        {
+          "query": "das fest der liebe",
+          "normQuery": "das fest der liebe",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "DE",
+          "headlines": []
+        },
+        {
+          "query": "dune 3 kritik",
+          "normQuery": "dune 3 kritik",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "DE",
+          "headlines": [
+            "Gegenentwurf zu Marvel: Denis Villeneuves \"Dune 3\" ist handgemacht - ein Qualitätsmerkmal?",
+            "\"Dunesday\" sorgt für Rekordeinnahmen an Kinokassen"
+          ]
+        },
+        {
+          "query": "jonah hill",
+          "normQuery": "jonah hill",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "CA",
+          "headlines": [
+            "A Lil Wayne Biopic by A24 Is Being Produced by Jonah Hill",
+            "Lil Wayne biopic in the works at A24, CultureCrave reports"
+          ]
+        },
+        {
+          "query": "avalanche canada",
+          "normQuery": "avalanche canada",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "CA",
+          "headlines": [
+            "Alberta boy dies after avalanche during B.C. snowmobiling trip",
+            "Alberta teen killed in avalanche while snowmobiling with father near Golden, B.C."
+          ]
+        },
+        {
+          "query": "kirk cousins",
+          "normQuery": "kirk cousins",
+          "trafficText": "500+",
+          "trafficNum": 500,
+          "geo": "CA",
+          "headlines": [
+            "The Vikings got Kirk Cousins for games like SNF vs. Lions",
+            "Week 15 Sunday Night Football DFS Showdown Strategies: Kirk Cousins is the Pick at Captain"
+          ]
+        },
+        {
+          "query": "bobby wagner",
+          "normQuery": "bobby wagner",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "CA",
+          "headlines": [
+            "DJ Moore's best plays from 2-TD, 113-yard game vs. Bears Week 15",
+            "DJ Moore snags two TDs in Week 15"
+          ]
+        },
+        {
+          "query": "matthew savoie",
+          "normQuery": "matthew savoie",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "CA",
+          "headlines": [
+            "What can NHL comparables tell us about what to expect from Matt Savoie’s sophomore season?",
+            "RELEASE: Oilers recall Matt Savoie from Bakersfield"
+          ]
+        },
+        {
+          "query": "the night before",
+          "normQuery": "the night before",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "CA",
+          "headlines": [
+            "The Night Before Streams on STARZ in the United States",
+            "STARZ Streams The Night Before in the US"
+          ]
+        },
+        {
+          "query": "lions",
+          "normQuery": "lions",
+          "trafficText": "1000+",
+          "trafficNum": 1000,
+          "geo": "CA",
+          "headlines": [
+            "NFL Week 15 preview: Lions, Vikings meet in pivotal NFC North clash",
+            "5 things to watch: Lions at Vikings"
+          ]
+        },
+        {
+          "query": "colorado avalanche",
+          "normQuery": "colorado avalanche",
+          "trafficText": "1000+",
+          "trafficNum": 1000,
+          "geo": "CA",
+          "headlines": [
+            "MacKinnon will return from injury for Avalanche against Kraken",
+            "Avs’ MacKinnon returns to lineup vs. Kraken after missing 16 games with lower-body injury"
+          ]
+        },
+        {
+          "query": "iihf world juniors",
+          "normQuery": "iihf world juniors",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "CA",
+          "headlines": [
+            "Kraken prospect Reid named U.S. captain for World Juniors",
+            "Kraken’s Chase Reid named captain of 2027 U.S. World Junior team"
+          ]
+        },
+        {
+          "query": "new zealand vs australia",
+          "normQuery": "new zealand vs australia",
+          "trafficText": "500+",
+          "trafficNum": 500,
+          "geo": "CA",
+          "headlines": [
+            "Australia v New Zealand: second men’s Test, day five – live",
+            "LIVE BLOG: Head, Renshaw make positive start in big chase"
+          ]
+        },
+        {
+          "query": "bucks - warriors",
+          "normQuery": "bucks warriors",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "ES",
+          "headlines": [
+            "Warriors vs Bucks LIVE, Score Updates, Stats and NBA Play-by-Play (30-32)",
+            "Luke Kennard (back) upgraded to available Sunday"
+          ]
+        },
+        {
+          "query": "chris evans",
+          "normQuery": "chris evans",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "ES",
+          "headlines": [
+            "2 Years Later, Chris Evans’ $250 Million Fantasy Adventure Is Winning on Prime Video",
+            "Dwayne Johnson and Chris Evans' 'Red One' Sequel Gets Update From Director & Producer"
+          ]
+        },
+        {
+          "query": "pelicans - spurs",
+          "normQuery": "pelicans spurs",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "ES",
+          "headlines": [
+            "New Orleans Pelicans vs San Antonio Spurs: preview, predictions and stats",
+            "Eintracht Frankfurt vs. Gentle Mates: Total Maps"
+          ]
+        },
+        {
+          "query": "pipi estrada",
+          "normQuery": "pipi estrada",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "ES",
+          "headlines": [
+            "Gianmarco Onestini, la excepción con la que 'GH VIP 9' salda una deuda pendiente con la audiencia",
+            "Estos son los nominados de 'GH VIP 9' que se juegan la salida esta semana: Nochebuena adelanta el adiós"
+          ]
+        },
+        {
+          "query": "hawks - thunder",
+          "normQuery": "hawks thunder",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "ES",
+          "headlines": [
+            "Hawks - Thunder LIVE. NBA latest updates",
+            "Atlanta Hawks, Oklahoma City Thunder meet in non-conference showdown | Watch on ANF"
+          ]
+        },
+        {
+          "query": "cavaliers - jazz",
+          "normQuery": "cavaliers jazz",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "ES",
+          "headlines": [
+            "Cavs vs. Jazz: Preview, how to watch, odds, and injury report",
+            "Cavaliers beat Jazz 119-115 despite Keyonte George"
+          ]
+        },
+        {
+          "query": "heat - kings",
+          "normQuery": "heat kings",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "ES",
+          "headlines": [
+            "Heat provide injury update on Davion Mitchell",
+            "Andrew Wiggins (back) ruled out Sunday vs. Kings"
+          ]
+        },
+        {
+          "query": "logroño united contra fútbol club barcelona femenino",
+          "normQuery": "logrono united contra futbol club barcelona femenino",
+          "trafficText": "2000+",
+          "trafficNum": 2000,
+          "geo": "ES",
+          "headlines": [
+            "Logroño United - Barcelona de la Copa de la Reina hoy por TV, en directo y online",
+            "Martina, en el foco"
+          ]
+        },
+        {
+          "query": "sueldazo",
+          "normQuery": "sueldazo",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "ES",
+          "headlines": [
+            "Sueldazo de la ONCE: comprobar sorteo del domingo 20 de diciembre",
+            "Resultado ONCE: Comprobar Sueldazo y Super Once hoy domingo 20 de diciembre de 2026"
+          ]
+        },
+        {
+          "query": "semáforo",
+          "normQuery": "semaforo",
+          "trafficText": "1000+",
+          "trafficNum": 1000,
+          "geo": "ES",
+          "headlines": [
+            "Un conductor pierde el control de su vehículo y arranca un semáforo de la calle General Elorza de Oviedo",
+            "Un coche de alta gama choca contra un semáforo en la calle General Elorza de Oviedo sin dejar heridos"
+          ]
+        },
+        {
+          "query": "neuromancer apple tv",
+          "normQuery": "neuromancer apple tv",
+          "trafficText": "1000+",
+          "trafficNum": 1000,
+          "geo": "US",
+          "headlines": [
+            "Everything Coming To Apple TV In January 2027: Full List Of Movies & TV Shows",
+            "Apple TV January 2027 Schedule Announced"
+          ]
+        },
+        {
+          "query": "jordan mason",
+          "normQuery": "jordan mason",
+          "trafficText": "1000+",
+          "trafficNum": 1000,
+          "geo": "US",
+          "headlines": [
+            "Fantasy Football Week 15 Start ‘Em, Sit ‘Em: Sean Tucker vs. Jaylen Warren",
+            "Who Should I Start for Week 15? Jordan Mason, Aaron Jones Sr., Jordan Addison, Jahmyr Gibbs, Myles Price, Amon-Ra St. Brown, Justin Jefferson, Isaac TeSlaa, Tai Felton, Jacob Saylors"
+          ]
+        },
+        {
+          "query": "devin white",
+          "normQuery": "devin white",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "US",
+          "headlines": [
+            "Lions DC Reveals Dual Role for ‘Unbelievable’ Addition"
+          ]
+        },
+        {
+          "query": "michelle pfeiffer",
+          "normQuery": "michelle pfeiffer",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "US",
+          "headlines": [
+            "Michelle Pfeiffer Movies and TV Shows: The Madison and More",
+            "Michelle Pfeiffer Earns Two Golden Globe Nominations for 2027"
+          ]
+        },
+        {
+          "query": "kirk cousins",
+          "normQuery": "kirk cousins",
+          "trafficText": "10000+",
+          "trafficNum": 10000,
+          "geo": "US",
+          "headlines": [
+            "Kirk Cousins has a 117.5 career passer rating vs. the Lions",
+            "Vikings QB Kirk Cousins is 'familiar foe' to Lions but presents new challenge"
+          ]
+        },
+        {
+          "query": "detroit lions vs minnesota vikings match player stats",
+          "normQuery": "detroit lions vs minnesota vikings match player stats",
+          "trafficText": "5000+",
+          "trafficNum": 5000,
+          "geo": "US",
+          "headlines": [
+            "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
+            "Lions vs. Vikings score, live updates: Jahmyr Gibbs returns from ankle injury for big-time NFC North showdown on 'Sunday Night Football'"
+          ]
+        },
+        {
+          "query": "niu vs iowa",
+          "normQuery": "niu vs iowa",
+          "trafficText": "2000+",
+          "trafficNum": 2000,
+          "geo": "US",
+          "headlines": [
+            "Where to watch Iowa women's basketball vs. Northern Illinois today",
+            "Iowa Women's Basketball Tip Time Preview: Northern Illinois Huskies"
+          ]
+        },
+        {
+          "query": "bobby wagner",
+          "normQuery": "bobby wagner",
+          "trafficText": "2000+",
+          "trafficNum": 2000,
+          "geo": "US",
+          "headlines": [
+            "Inside Lions LB Bobby Wagner's pickup games with ex-NBAers Isaiah Thomas and Jamal Crawford",
+            "Bobby Wagner's Pickup Games with Jamal Crawford, Isaiah Thomas Revealed After NFL Return with Lions"
+          ]
+        },
+        {
+          "query": "kyler murray",
+          "normQuery": "kyler murray",
+          "trafficText": "500+",
+          "trafficNum": 500,
+          "geo": "US",
+          "headlines": [
+            "USC commit Trey Wright breaks Kyler Murray's single-season record",
+            "2028 QB Trey Wright discusses record breaking season, commitment status following stellar state championship"
+          ]
+        },
+        {
+          "query": "jared goff wife",
+          "normQuery": "jared goff wife",
+          "trafficText": "500+",
+          "trafficNum": 500,
+          "geo": "US",
+          "headlines": [
+            "Jared Goff Wife: Model Christen Harper Shared Sports Illustrated Swimsuit Video",
+            "Jared Goff's Wife Christen Harper Shares a Family Update for the Holidays"
+          ]
+        },
+        {
           "query": "iphone 16",
           "normQuery": "iphone 16",
           "trafficText": "200+",
@@ -1240,222 +1456,6 @@
           "headlines": [
             "Heat provide injury update on Davion Mitchell",
             "Andrew Wiggins (back) ruled out Sunday vs. Kings"
-          ]
-        },
-        {
-          "query": "vikings – lions",
-          "normQuery": "vikings lions",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "DE",
-          "headlines": [
-            "Vikings vs. Lions Week 15 Game Preview",
-            "Live NFL on Sky Sports Main Event HD: full details and when it's on"
-          ]
-        },
-        {
-          "query": "vollmond dezember 2026",
-          "normQuery": "vollmond dezember 2026",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "DE",
-          "headlines": [
-            "Supermond: Größter Vollmond in der Nacht zum 24. Dezember 2026",
-            "Jahrhundertereignis an Heiligabend: Riesiger Supermond sorgt für verblüffende Täuschung"
-          ]
-        },
-        {
-          "query": "oilers – ducks",
-          "normQuery": "oilers ducks",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "DE",
-          "headlines": [
-            "Pre-Scout: Oilers in festive mood welcoming their Grinch (Ducks) before Christmas break",
-            "Best NHL Anytime Goal Scorer Picks Today for Sunday, December 20"
-          ]
-        },
-        {
-          "query": "tevez abschiedsspiel",
-          "normQuery": "tevez abschiedsspiel",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "DE",
-          "headlines": [
-            "Fußball heute live: Tevez-Abschiedsspiel – Übertragung im TV & Stream",
-            "Wo läuft Carlos Tévez’ Abschied mit Arturo Vidal als Hauptakteur im TV?"
-          ]
-        },
-        {
-          "query": "mike tyson",
-          "normQuery": "mike tyson",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "DE",
-          "headlines": [
-            "Chicago bears defensive tackle Grady Jarrett gets the sack on Buffalo Bills quarterback Josh Allen for 3-yard loss",
-            "‘From Dad to Mike Tyson:’ How Chicago woke up a monster, Josh Allen"
-          ]
-        },
-        {
-          "query": "epic games store gratis spiele",
-          "normQuery": "epic games store gratis spiele",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "DE",
-          "headlines": [
-            "Gratis-Guide: «Graveyard Keeper» ist die neue Überraschung in Epics Weihnachtsaktion – News",
-            "Epic Games Store veröffentlicht fünftes kostenloses Mystery-Game zu Weihnachten 2026"
-          ]
-        },
-        {
-          "query": "daisy ridley",
-          "normQuery": "daisy ridley",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "DE",
-          "headlines": [
-            "STAR WARS Fans Are Giving Up on Daisy Ridley’s Rey Movie After 3 Years of Waiting"
-          ]
-        },
-        {
-          "query": "kate beckinsale",
-          "normQuery": "kate beckinsale",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "DE",
-          "headlines": [
-            "‘Underworld’ star Sophia Myles claims Kate Beckinsale requested she not return for sequels",
-            "23 Years Later, ‘Underworld’ Star Officially Confirms Why She Didn’t Return for the Sequels"
-          ]
-        },
-        {
-          "query": "das fest der liebe",
-          "normQuery": "das fest der liebe",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "DE",
-          "headlines": []
-        },
-        {
-          "query": "dune 3 kritik",
-          "normQuery": "dune 3 kritik",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "DE",
-          "headlines": [
-            "Gegenentwurf zu Marvel: Denis Villeneuves \"Dune 3\" ist handgemacht - ein Qualitätsmerkmal?",
-            "\"Dunesday\" sorgt für Rekordeinnahmen an Kinokassen"
-          ]
-        },
-        {
-          "query": "dallas cowboys standings",
-          "normQuery": "dallas cowboys standings",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "AU",
-          "headlines": [
-            "Source: Cowboys' George Pickens benched for 1st series for disciplinary reasons",
-            "Cowboys WR George Pickens benched for opening series vs. Rams"
-          ]
-        },
-        {
-          "query": "ai cyberattacks australian banking sector",
-          "normQuery": "ai cyberattacks australian banking sector",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "AU",
-          "headlines": [
-            "Cybersecurity threats to hit productivity, inflation",
-            "Australians urged to only 'buy what you need' amid rise in cyber attacks"
-          ]
-        },
-        {
-          "query": "james tedesco roosters contract extension",
-          "normQuery": "james tedesco roosters contract extension",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "AU",
-          "headlines": [
-            "Roosters captain Tedesco signs contract extension",
-            "Immediate release granted as unsettled co-captain's new club revealed; Teddy’s HUGE Roosters update"
-          ]
-        },
-        {
-          "query": "rylan gray",
-          "normQuery": "rylan gray",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "AU",
-          "headlines": [
-            "Rylan Gray breaks silence on shock DJR sacking",
-            "Johnson: Reynolds can perform with the 'right people'"
-          ]
-        },
-        {
-          "query": "adelaide weather",
-          "normQuery": "adelaide weather",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "AU",
-          "headlines": [
-            "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
-            "Record hot night ahead of strong winds that could ground fire aircraft"
-          ]
-        },
-        {
-          "query": "josh frydenberg",
-          "normQuery": "josh frydenberg",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "AU",
-          "headlines": [
-            "Jewish leader challenges Coalition over opposition to hate speech laws",
-            "Royal commission key guide for anti-Semitism reforms"
-          ]
-        },
-        {
-          "query": "house",
-          "normQuery": "house",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "AU",
-          "headlines": [
-            "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-            "U.S. Senate passes export-control legislation amid Nvidia concerns"
-          ]
-        },
-        {
-          "query": "queen mary of denmark",
-          "normQuery": "queen mary of denmark",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "AU",
-          "headlines": [
-            "Queen Mary's tender Christmas moment with Crown Prince Christian delights fans",
-            "Queen Mary of Denmark shares behind-the-scenes family photos of the royal family decorating their Christmas tree"
-          ]
-        },
-        {
-          "query": "vikings vs lions",
-          "normQuery": "vikings vs lions",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "AU",
-          "headlines": [
-            "Lions at Vikings: How to watch, listen and follow",
-            "Lions-Vikings betting preview: Tips, analysis and our top prop plays"
-          ]
-        },
-        {
-          "query": "gary o'neil fired 2026",
-          "normQuery": "gary o neil fired 2026",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "AU",
-          "headlines": [
-            "Ipswich sack Gary O'Neil as Premier League relegation fears increase",
-            "Gary O'Neil: Ipswich sack manager after just six months in charge"
           ]
         }
       ]
