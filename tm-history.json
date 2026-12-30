@@ -1,7 +1,1445 @@
 {
   "version": 1,
-  "updatedAt": 1798610469177,
+  "updatedAt": 1798611587856,
   "snapshots": [
+    {
+      "ts": 1798611587856,
+      "source": "cloud",
+      "players": [
+        {
+          "tmId": "1221818",
+          "name": "André",
+          "normName": "andre",
+          "marketValue": "€16.00M",
+          "relativeUrl": "/andre/profil/spieler/1221818",
+          "ranks": {
+            "it": 1,
+            "de": 5
+          }
+        },
+        {
+          "tmId": "845654",
+          "name": "Kenan Yıldız",
+          "normName": "kenan yildiz",
+          "marketValue": "€75.00M",
+          "relativeUrl": "/kenan-yildiz/profil/spieler/845654",
+          "ranks": {
+            "it": 2,
+            "com": 7,
+            "fr": 1,
+            "co.uk": 7,
+            "de": 4
+          }
+        },
+        {
+          "tmId": "660860",
+          "name": "Diego Coppola",
+          "normName": "diego coppola",
+          "marketValue": "€30.00M",
+          "relativeUrl": "/diego-coppola/profil/spieler/660860",
+          "ranks": {
+            "it": 3
+          }
+        },
+        {
+          "tmId": "289446",
+          "name": "Yerry Mina",
+          "normName": "yerry mina",
+          "marketValue": "€2.50M",
+          "relativeUrl": "/yerry-mina/profil/spieler/289446",
+          "ranks": {
+            "it": 4
+          }
+        },
+        {
+          "tmId": "579289",
+          "name": "Paulos Abraham",
+          "normName": "paulos abraham",
+          "marketValue": "€4.00M",
+          "relativeUrl": "/paulos-abraham/profil/spieler/579289",
+          "ranks": {
+            "it": 5
+          }
+        },
+        {
+          "tmId": "116722",
+          "name": "Hristo Kolev",
+          "normName": "hristo kolev",
+          "marketValue": null,
+          "relativeUrl": "/hristo-kolev/profil/spieler/116722",
+          "ranks": {
+            "it": 6
+          }
+        },
+        {
+          "tmId": "907359",
+          "name": "Diógenes",
+          "normName": "diogenes",
+          "marketValue": "€1.50M",
+          "relativeUrl": "/diogenes/profil/spieler/907359",
+          "ranks": {
+            "it": 7,
+            "com": 2,
+            "fr": 10,
+            "co.uk": 2,
+            "nl": 1,
+            "es": 1
+          }
+        },
+        {
+          "tmId": "116714",
+          "name": "Georgi Yordanov",
+          "normName": "georgi yordanov",
+          "marketValue": null,
+          "relativeUrl": "/georgi-yordanov/profil/spieler/116714",
+          "ranks": {
+            "it": 8
+          }
+        },
+        {
+          "tmId": "821124",
+          "name": "Nicola Anelli",
+          "normName": "nicola anelli",
+          "marketValue": "€300.00K",
+          "relativeUrl": "/nicola-anelli/profil/spieler/821124",
+          "ranks": {
+            "it": 9
+          }
+        },
+        {
+          "tmId": "315858",
+          "name": "Gianluigi Donnarumma",
+          "normName": "gianluigi donnarumma",
+          "marketValue": "€40.00M",
+          "relativeUrl": "/gianluigi-donnarumma/profil/spieler/315858",
+          "ranks": {
+            "it": 10
+          }
+        },
+        {
+          "tmId": "866849",
+          "name": "Léo Fernandes",
+          "normName": "leo fernandes",
+          "marketValue": "€250.00K",
+          "relativeUrl": "/leo-fernandes/profil/spieler/866849",
+          "ranks": {
+            "com": 1,
+            "co.uk": 1
+          }
+        },
+        {
+          "tmId": "1060087",
+          "name": "Charalampos Kostoulas",
+          "normName": "charalampos kostoulas",
+          "marketValue": "€50.00M",
+          "relativeUrl": "/charalampos-kostoulas/profil/spieler/1060087",
+          "ranks": {
+            "com": 3,
+            "co.uk": 3
+          }
+        },
+        {
+          "tmId": "229604",
+          "name": "Gerónimo Rulli",
+          "normName": "geronimo rulli",
+          "marketValue": "€3.50M",
+          "relativeUrl": "/geronimo-rulli/profil/spieler/229604",
+          "ranks": {
+            "com": 4,
+            "fr": 9,
+            "co.uk": 4,
+            "es": 2
+          }
+        },
+        {
+          "tmId": "8198",
+          "name": "Cristiano  Ronaldo",
+          "normName": "cristiano ronaldo",
+          "marketValue": "€10.00M",
+          "relativeUrl": "/cristiano-ronaldo/profil/spieler/8198",
+          "ranks": {
+            "com": 5,
+            "fr": 2,
+            "co.uk": 5
+          }
+        },
+        {
+          "tmId": "1032711",
+          "name": "Dinh Bac Nguyen",
+          "normName": "dinh bac nguyen",
+          "marketValue": "€500.00K",
+          "relativeUrl": "/dinh-bac-nguyen/profil/spieler/1032711",
+          "ranks": {
+            "com": 6,
+            "co.uk": 6
+          }
+        },
+        {
+          "tmId": "28003",
+          "name": "Lionel Messi",
+          "normName": "lionel messi",
+          "marketValue": "€15.00M",
+          "relativeUrl": "/lionel-messi/profil/spieler/28003",
+          "ranks": {
+            "com": 8,
+            "co.uk": 8,
+            "de": 10,
+            "es": 10
+          }
+        },
+        {
+          "tmId": "418560",
+          "name": "Erling Haaland",
+          "normName": "erling haaland",
+          "marketValue": "€220.00M",
+          "relativeUrl": "/erling-haaland/profil/spieler/418560",
+          "ranks": {
+            "com": 9,
+            "co.uk": 9
+          }
+        },
+        {
+          "tmId": "258923",
+          "name": "Marcus Rashford",
+          "normName": "marcus rashford",
+          "marketValue": "€25.00M",
+          "relativeUrl": "/marcus-rashford/profil/spieler/258923",
+          "ranks": {
+            "com": 10,
+            "co.uk": 10,
+            "us": 5
+          }
+        },
+        {
+          "tmId": "1062772",
+          "name": "Maxence Agnoly",
+          "normName": "maxence agnoly",
+          "marketValue": "€0.00",
+          "relativeUrl": "/maxence-agnoly/profil/spieler/1062772",
+          "ranks": {
+            "fr": 3
+          }
+        },
+        {
+          "tmId": "138909",
+          "name": "Anthony Desmartin",
+          "normName": "anthony desmartin",
+          "marketValue": null,
+          "relativeUrl": "/anthony-desmartin/profil/spieler/138909",
+          "ranks": {
+            "fr": 4
+          }
+        },
+        {
+          "tmId": "88755",
+          "name": "Kevin De Bruyne",
+          "normName": "kevin de bruyne",
+          "marketValue": "€5.00M",
+          "relativeUrl": "/kevin-de-bruyne/profil/spieler/88755",
+          "ranks": {
+            "fr": 5
+          }
+        },
+        {
+          "tmId": "709969",
+          "name": "Ilias Akhomach",
+          "normName": "ilias akhomach",
+          "marketValue": "€12.00M",
+          "relativeUrl": "/ilias-akhomach/profil/spieler/709969",
+          "ranks": {
+            "fr": 6,
+            "es": 3
+          }
+        },
+        {
+          "tmId": "1191480",
+          "name": "Jonathan Baba",
+          "normName": "jonathan baba",
+          "marketValue": null,
+          "relativeUrl": "/jonathan-baba/profil/spieler/1191480",
+          "ranks": {
+            "fr": 7
+          }
+        },
+        {
+          "tmId": "919262",
+          "name": "André Luiz",
+          "normName": "andre luiz",
+          "marketValue": "€15.00M",
+          "relativeUrl": "/andre-luiz/profil/spieler/919262",
+          "ranks": {
+            "fr": 8
+          }
+        },
+        {
+          "tmId": "85288",
+          "name": "Isco",
+          "normName": "isco",
+          "marketValue": "€3.00M",
+          "relativeUrl": "/isco/profil/spieler/85288",
+          "ranks": {
+            "us": 1
+          }
+        },
+        {
+          "tmId": "58358",
+          "name": "Thomas Müller",
+          "normName": "thomas muller",
+          "marketValue": "€4.00M",
+          "relativeUrl": "/thomas-mueller/profil/spieler/58358",
+          "ranks": {
+            "us": 2,
+            "de": 8
+          }
+        },
+        {
+          "tmId": "504849",
+          "name": "Kaoru Mitoma",
+          "normName": "kaoru mitoma",
+          "marketValue": "€20.00M",
+          "relativeUrl": "/kaoru-mitoma/profil/spieler/504849",
+          "ranks": {
+            "us": 3
+          }
+        },
+        {
+          "tmId": "1097139",
+          "name": "Ayyoub Bouaddi",
+          "normName": "ayyoub bouaddi",
+          "marketValue": "€100.00M",
+          "relativeUrl": "/ayyoub-bouaddi/profil/spieler/1097139",
+          "ranks": {
+            "us": 4
+          }
+        },
+        {
+          "tmId": "13719",
+          "name": "Nick Culkin",
+          "normName": "nick culkin",
+          "marketValue": null,
+          "relativeUrl": "/nick-culkin/profil/spieler/13719",
+          "ranks": {
+            "us": 6
+          }
+        },
+        {
+          "tmId": "452084",
+          "name": "Ahmed Kutucu",
+          "normName": "ahmed kutucu",
+          "marketValue": "€2.00M",
+          "relativeUrl": "/ahmed-kutucu/profil/spieler/452084",
+          "ranks": {
+            "us": 7
+          }
+        },
+        {
+          "tmId": "45858",
+          "name": "Christian Noboa",
+          "normName": "christian noboa",
+          "marketValue": "€0.00",
+          "relativeUrl": "/christian-noboa/profil/spieler/45858",
+          "ranks": {
+            "us": 8
+          }
+        },
+        {
+          "tmId": "917911",
+          "name": "Anis Hadj Moussa",
+          "normName": "anis hadj moussa",
+          "marketValue": "€32.00M",
+          "relativeUrl": "/anis-hadj-moussa/profil/spieler/917911",
+          "ranks": {
+            "us": 9,
+            "nl": 2
+          }
+        },
+        {
+          "tmId": "1244039",
+          "name": "Kai Montagu",
+          "normName": "kai montagu",
+          "marketValue": "€100.00K",
+          "relativeUrl": "/kai-montagu/profil/spieler/1244039",
+          "ranks": {
+            "us": 10
+          }
+        },
+        {
+          "tmId": "981693",
+          "name": "Don-Angelo Konadu",
+          "normName": "don angelo konadu",
+          "marketValue": "€3.00M",
+          "relativeUrl": "/don-angelo-konadu/profil/spieler/981693",
+          "ranks": {
+            "nl": 3
+          }
+        },
+        {
+          "tmId": "381963",
+          "name": "Mike Tresor",
+          "normName": "mike tresor",
+          "marketValue": "€1.50M",
+          "relativeUrl": "/mike-tresor/profil/spieler/381963",
+          "ranks": {
+            "nl": 4
+          }
+        },
+        {
+          "tmId": "502289",
+          "name": "Dylan Mbayo",
+          "normName": "dylan mbayo",
+          "marketValue": "€1.70M",
+          "relativeUrl": "/dylan-mbayo/profil/spieler/502289",
+          "ranks": {
+            "nl": 5
+          }
+        },
+        {
+          "tmId": "474949",
+          "name": "Marouane Afaker",
+          "normName": "marouane afaker",
+          "marketValue": "€0.00",
+          "relativeUrl": "/marouane-afaker/profil/spieler/474949",
+          "ranks": {
+            "nl": 6
+          }
+        },
+        {
+          "tmId": "410708",
+          "name": "Pascal Struijk",
+          "normName": "pascal struijk",
+          "marketValue": "€22.00M",
+          "relativeUrl": "/pascal-struijk/profil/spieler/410708",
+          "ranks": {
+            "nl": 7
+          }
+        },
+        {
+          "tmId": "645686",
+          "name": "Lamare Bogarde",
+          "normName": "lamare bogarde",
+          "marketValue": "€15.00M",
+          "relativeUrl": "/lamare-bogarde/profil/spieler/645686",
+          "ranks": {
+            "nl": 8
+          }
+        },
+        {
+          "tmId": "139607",
+          "name": "Guilherme",
+          "normName": "guilherme",
+          "marketValue": "€150.00K",
+          "relativeUrl": "/guilherme/profil/spieler/139607",
+          "ranks": {
+            "nl": 9
+          }
+        },
+        {
+          "tmId": "438496",
+          "name": "Randy Gyamenah",
+          "normName": "randy gyamenah",
+          "marketValue": "€25.00K",
+          "relativeUrl": "/randy-gyamenah/profil/spieler/438496",
+          "ranks": {
+            "nl": 10
+          }
+        },
+        {
+          "tmId": "482072",
+          "name": "Kévin Denkey",
+          "normName": "kevin denkey",
+          "marketValue": "€18.00M",
+          "relativeUrl": "/kevin-denkey/profil/spieler/482072",
+          "ranks": {
+            "de": 1
+          }
+        },
+        {
+          "tmId": "1009732",
+          "name": "Cavan Sullivan",
+          "normName": "cavan sullivan",
+          "marketValue": "€15.00M",
+          "relativeUrl": "/cavan-sullivan/profil/spieler/1009732",
+          "ranks": {
+            "de": 2
+          }
+        },
+        {
+          "tmId": "1200419",
+          "name": "Djylian N'Guessan",
+          "normName": "djylian n guessan",
+          "marketValue": "€5.00M",
+          "relativeUrl": "/djylian-n-guessan/profil/spieler/1200419",
+          "ranks": {
+            "de": 3
+          }
+        },
+        {
+          "tmId": "445939",
+          "name": "Omar Marmoush",
+          "normName": "omar marmoush",
+          "marketValue": "€45.00M",
+          "relativeUrl": "/omar-marmoush/profil/spieler/445939",
+          "ranks": {
+            "de": 6
+          }
+        },
+        {
+          "tmId": "344069",
+          "name": "Anton Stach",
+          "normName": "anton stach",
+          "marketValue": "€30.00M",
+          "relativeUrl": "/anton-stach/profil/spieler/344069",
+          "ranks": {
+            "de": 7
+          }
+        },
+        {
+          "tmId": "1007391",
+          "name": "Neil Pierre",
+          "normName": "neil pierre",
+          "marketValue": "€10.00M",
+          "relativeUrl": "/neil-pierre/profil/spieler/1007391",
+          "ranks": {
+            "de": 9
+          }
+        },
+        {
+          "tmId": "733579",
+          "name": "Clayton",
+          "normName": "clayton",
+          "marketValue": "€4.00M",
+          "relativeUrl": "/clayton/profil/spieler/733579",
+          "ranks": {
+            "es": 4
+          }
+        },
+        {
+          "tmId": "895074",
+          "name": "Mahamadou Susoho",
+          "normName": "mahamadou susoho",
+          "marketValue": "€2.50M",
+          "relativeUrl": "/mahamadou-susoho/profil/spieler/895074",
+          "ranks": {
+            "es": 5
+          }
+        },
+        {
+          "tmId": "129476",
+          "name": "Gerard Deulofeu",
+          "normName": "gerard deulofeu",
+          "marketValue": "€0.00",
+          "relativeUrl": "/gerard-deulofeu/profil/spieler/129476",
+          "ranks": {
+            "es": 6
+          }
+        },
+        {
+          "tmId": "96341",
+          "name": "Romelu Lukaku",
+          "normName": "romelu lukaku",
+          "marketValue": "€5.00M",
+          "relativeUrl": "/romelu-lukaku/profil/spieler/96341",
+          "ranks": {
+            "es": 7
+          }
+        },
+        {
+          "tmId": "461631",
+          "name": "Juan Carlos Arana",
+          "normName": "juan carlos arana",
+          "marketValue": "€900.00K",
+          "relativeUrl": "/juan-carlos-arana/profil/spieler/461631",
+          "ranks": {
+            "es": 8
+          }
+        },
+        {
+          "tmId": "248105",
+          "name": "Jonatan Álvez",
+          "normName": "jonatan alvez",
+          "marketValue": "€0.00",
+          "relativeUrl": "/jonatan-alvez/profil/spieler/248105",
+          "ranks": {
+            "es": 9
+          }
+        }
+      ],
+      "googleTrends": [
+        {
+          "query": "lakers schedule",
+          "normQuery": "lakers schedule",
+          "trafficText": "500+",
+          "trafficNum": 500,
+          "geo": "US",
+          "headlines": [
+            "Austin Reaves sheds fever, authors 'gutsy performance' in Lakers' victory",
+            "Starting 5: Austin Reaves headlines standout performances across the league"
+          ]
+        },
+        {
+          "query": "aaron taylor johnson",
+          "normQuery": "aaron taylor johnson",
+          "trafficText": "2000+",
+          "trafficNum": 2000,
+          "geo": "US",
+          "headlines": [
+            "Aaron Taylor-Johnson Says There’s No ‘Animosity’ Between Him and Robert Pattinson After James Bond Casting",
+            "Aaron Taylor-Johnson Officially Responds to Robert Pattinson Becoming James Bond: \"No Animosity\""
+          ]
+        },
+        {
+          "query": "louisville football",
+          "normQuery": "louisville football",
+          "trafficText": "2000+",
+          "trafficNum": 2000,
+          "geo": "US",
+          "headlines": [
+            "A glance at Wednesday’s TaxSlayer Gator Bowl at EverBank Stadium",
+            "KICKOFF | Louisville vs. Auburn in the Gator Bowl: How to watch, what to watch"
+          ]
+        },
+        {
+          "query": "quentin grimes",
+          "normQuery": "quentin grimes",
+          "trafficText": "500+",
+          "trafficNum": 500,
+          "geo": "US",
+          "headlines": [
+            "‘Starter Quentin’ Grimes sends loud message by quietly filling in for Lakers",
+            "Fantasy Basketball Weekend Streamers: Quentin Grimes set to star with Luka Dončić sidelined"
+          ]
+        },
+        {
+          "query": "my tsa precheck id",
+          "normQuery": "my tsa precheck id",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "US",
+          "headlines": [
+            "TSA announces 4 major PreCheck changes, significant expansion of Touchless ID",
+            "No physical ID needed at Nashville International Airport security for eligible flyers, TSA says"
+          ]
+        },
+        {
+          "query": "lakers score",
+          "normQuery": "lakers score",
+          "trafficText": "1000+",
+          "trafficNum": 1000,
+          "geo": "US",
+          "headlines": [
+            "NBA MVP tiers: What coaches, execs say about eight players leading the race",
+            "And-Ones: MVP Race, All-Stars, Davis, Deadline Needs"
+          ]
+        },
+        {
+          "query": "sandro mamukelashvili",
+          "normQuery": "sandro mamukelashvili",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "US",
+          "headlines": [
+            "How a rotation change helped Sandro Mamukelashvili start to bounce back for Lakers",
+            "JJ Redick explained his adjustment to Sandro Mamukelashvili's minutes"
+          ]
+        },
+        {
+          "query": "mar a lago",
+          "normQuery": "mar a lago",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "US",
+          "headlines": [
+            "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+            "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say"
+          ]
+        },
+        {
+          "query": "jennifer lawrence",
+          "normQuery": "jennifer lawrence",
+          "trafficText": "1000+",
+          "trafficNum": 1000,
+          "geo": "US",
+          "headlines": [
+            "Emma Stone Responds to Close Friend Jennifer Lawrence’s Claims That She Would Beat Her in a Physical Fight",
+            "‘I’d Eat Her Alive’: Emma Stone Claims She Has One Advantage Over Jennifer Lawrence"
+          ]
+        },
+        {
+          "query": "kobe bryant",
+          "normQuery": "kobe bryant",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "US",
+          "headlines": [
+            "\"I don't even know what he's done\" - Kobe Bryant dismissed Jeremy Lin the night before he dropped 38 on his Lakers",
+            "Paul Pierce gets last laugh with Draymond Green after Anthony Davis trade - The Athletic"
+          ]
+        },
+        {
+          "query": "brisbane roar vs perth glory",
+          "normQuery": "brisbane roar vs perth glory",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "AU",
+          "headlines": [
+            "Ins and Outs MW 10: Big names return for both Roar and Glory",
+            "Hore’s scoring dilemma as he braces for Roar return"
+          ]
+        },
+        {
+          "query": "dominick barlow",
+          "normQuery": "dominick barlow",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "AU",
+          "headlines": [
+            "Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
+            "Jaylen Brown OUT, LeBron James and Joel Embiid available for Sixers-Kings"
+          ]
+        },
+        {
+          "query": "will trent",
+          "normQuery": "will trent",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "AU",
+          "headlines": [
+            "‘Will Trent’ Is Officially Getting a New Boss",
+            "WILL TRENT Season 5 Cast Photos"
+          ]
+        },
+        {
+          "query": "taylor sheridan",
+          "normQuery": "taylor sheridan",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "AU",
+          "headlines": [
+            "Taylor Sheridan Refunded Jennifer Lawrence After Their First Acting Lesson",
+            "Yellowstone creator Taylor Sheridan recalls telling 17-year-old Jennifer Lawrence not to take acting lessons"
+          ]
+        },
+        {
+          "query": "rick kelly away from supercars",
+          "normQuery": "rick kelly away from supercars",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "AU",
+          "headlines": [
+            "Why Rick Kelly disconnected from Supercars entirely",
+            "SUMMER GRILL: Rick Kelly talks retirement and life away from racing"
+          ]
+        },
+        {
+          "query": "prosecutor response elizabeth holmes case",
+          "normQuery": "prosecutor response elizabeth holmes case",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "AU",
+          "headlines": [
+            "Elizabeth Holmes lawyers ask judge to throw out fraud conviction",
+            "Elizabeth Holmes' new court fight rests on 'repackaged' failed arguments, prosecutor says"
+          ]
+        },
+        {
+          "query": "australia national cricket team vs new zealand national cricket team",
+          "normQuery": "australia national cricket team vs new zealand national cricket team",
+          "trafficText": "5000+",
+          "trafficNum": 5000,
+          "geo": "AU",
+          "headlines": [
+            "Steve Smith says he is unsure whether this is his last MCG Test",
+            "Steve Smith’s eyebrow-raising response to speculation over his Test future"
+          ]
+        },
+        {
+          "query": "jebtsundamba khutuktu",
+          "normQuery": "jebtsundamba khutuktu",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "AU",
+          "headlines": [
+            "Eleven-year-old becomes Mongolia's top Buddhist leader",
+            "Mongolia appoints 11yo boy as new spiritual leader"
+          ]
+        },
+        {
+          "query": "josh hazlewood",
+          "normQuery": "josh hazlewood",
+          "trafficText": "500+",
+          "trafficNum": 500,
+          "geo": "AU",
+          "headlines": [
+            "‘Exploded in his face’: Andrew Bolt unleashes on Kevin Rudd after failed call to ‘media cops’",
+            "Inside Russia’s Sabotage Campaign: How Putin’s Intelligence Agencies Are at War with NATO"
+          ]
+        },
+        {
+          "query": "scott boland",
+          "normQuery": "scott boland",
+          "trafficText": "500+",
+          "trafficNum": 500,
+          "geo": "AU",
+          "headlines": [
+            "Mark Waugh calls for action after MCG footage prompts shock 'ban' proposal",
+            "Boland called out as legends lash Aussie team ‘ruthlessness’"
+          ]
+        },
+        {
+          "query": "markus lanz",
+          "normQuery": "markus lanz",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "DE",
+          "headlines": [
+            "Markus Lanz fällt heute aus: So lange pausiert die ZDF-Talkshow",
+            "Kein Markus Lanz heute: Wann läuft die nächste Folge der Talkshow im ZDF?"
+          ]
+        },
+        {
+          "query": "clima",
+          "normQuery": "clima",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "DE",
+          "headlines": []
+        },
+        {
+          "query": "hannah bauer sucht frau",
+          "normQuery": "hannah bauer sucht frau",
+          "trafficText": "2000+",
+          "trafficNum": 2000,
+          "geo": "DE",
+          "headlines": [
+            "„Mir fehlen gerade ein bisschen die Worte“: Hannah trauert um ihren Opa",
+            "Kurz nach dem \"Bauer sucht Frau\"-Wiedersehen teilt Hannah traurige Neuigkeiten"
+          ]
+        },
+        {
+          "query": "pakistan",
+          "normQuery": "pakistan",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "DE",
+          "headlines": [
+            "Pakistan Sees Deadliest Year of Violence Since 2012, Data Show",
+            "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says"
+          ]
+        },
+        {
+          "query": "roberta bieling rtl aktuell",
+          "normQuery": "roberta bieling rtl aktuell",
+          "trafficText": "1000+",
+          "trafficNum": 1000,
+          "geo": "DE",
+          "headlines": [
+            "Roberta Bieling: Nach Affäre ihres Mannes zurück bei „RTL aktuell“",
+            "Paukenschlag zu Weihnachten: News-Geschäftsführer Martin Gradl verlässt RTL Deutschland"
+          ]
+        },
+        {
+          "query": "kings – 76ers",
+          "normQuery": "kings 76ers",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "DE",
+          "headlines": [
+            "76ers 128-85 Kings (Dec 29, 2026) Game Recap",
+            "LeBron James posts fastest triple-double of career"
+          ]
+        },
+        {
+          "query": "will trent",
+          "normQuery": "will trent",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "DE",
+          "headlines": [
+            "Will Trent Season 5's New Amanda Replacement Star Clarifies Differences From Original Character",
+            "WILL TRENT Season 5 Cast Photos"
+          ]
+        },
+        {
+          "query": "todesursache",
+          "normQuery": "todesursache",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "DE",
+          "headlines": [
+            "Prowin-Gründer Ingolf Winter ist gestorben",
+            "Trauer um proWIN-Firmengründer Ingolf Winter"
+          ]
+        },
+        {
+          "query": "lotterie",
+          "normQuery": "lotterie",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "DE",
+          "headlines": [
+            "Lotto-Rekordgewinn: Glückspilz meldet sich seit Monaten nicht"
+          ]
+        },
+        {
+          "query": "brand",
+          "normQuery": "brand",
+          "trafficText": "500+",
+          "trafficNum": 500,
+          "geo": "DE",
+          "headlines": [
+            "Brand in Essen: Sieben Menschen verletzt – Feuerwehrmann erleidet Stromschlag",
+            "Feuerwehrmann mit Stromschlag: Sieben Verletzte bei Wohnungsbrand in Essen"
+          ]
+        },
+        {
+          "query": "eastenders eastenders",
+          "normQuery": "eastenders eastenders",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "GB",
+          "headlines": [
+            "Sir Tony Robinson to join EastEnders for special appearance",
+            "British comedy legend joins EastEnders for guest appearance"
+          ]
+        },
+        {
+          "query": "darts results yesterday",
+          "normQuery": "darts results yesterday",
+          "trafficText": "1000+",
+          "trafficNum": 1000,
+          "geo": "GB",
+          "headlines": [
+            "PDC World Darts Championship results: Second seed Gian van Veen stunned by brilliant Daryl Gurney comeback",
+            "Gurney fights back to stun second seed Van Veen while Humphries sails through"
+          ]
+        },
+        {
+          "query": "playstation 5",
+          "normQuery": "playstation 5",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "GB",
+          "headlines": [
+            "2027 video games: Resident Evil and Fable among ones to watch",
+            "The 10 most anticipated video games of 2027"
+          ]
+        },
+        {
+          "query": "ricky morton",
+          "normQuery": "ricky morton",
+          "trafficText": "1000+",
+          "trafficNum": 1000,
+          "geo": "GB",
+          "headlines": [
+            "WWE legend, 70, issues health update after being rushed to hospital following weeks of ignoring symptoms",
+            "Ricky Morton of the Rock ‘n’ Roll Express hospitalized"
+          ]
+        },
+        {
+          "query": "wielka brytania",
+          "normQuery": "wielka brytania",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "GB",
+          "headlines": [
+            "Amerykanom nie podoba się atak na Kubę. Sondaż nie pozostawia złudzeń",
+            "Opozycjonista zatrzymany po ataku na Kubę. \"Uznajemy go za osobę zaginioną\""
+          ]
+        },
+        {
+          "query": "lebron james",
+          "normQuery": "lebron james",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "GB",
+          "headlines": [
+            "Sixers rule Jaylen Brown (hamstring management) out vs. Kings",
+            "LeBron James (back) available vs. Sacramento"
+          ]
+        },
+        {
+          "query": "australia vs new zealand",
+          "normQuery": "australia vs new zealand",
+          "trafficText": "2000+",
+          "trafficNum": 2000,
+          "geo": "GB",
+          "headlines": [
+            "Australia vs New Zealand LIVE: Third Test, day five, Melbourne - cricket score & radio commentary",
+            "Devon Conway departs early in 201 chase after Nathan Smith's herculean six-for"
+          ]
+        },
+        {
+          "query": "kings vs 76ers",
+          "normQuery": "kings vs 76ers",
+          "trafficText": "500+",
+          "trafficNum": 500,
+          "geo": "GB",
+          "headlines": [
+            "76ers 128-85 Kings (30 Dec, 2026) Game Recap",
+            "LeBron James ties Gary Payton for fifth on the NBA’s steals list"
+          ]
+        },
+        {
+          "query": "lakers vs rockets",
+          "normQuery": "lakers vs rockets",
+          "trafficText": "1000+",
+          "trafficNum": 1000,
+          "geo": "GB",
+          "headlines": [
+            "Is Luka Dončić playing vs. Rockets? Latest Lakers injury update",
+            "Luka Doncic (quad) off injury report Tuesday"
+          ]
+        },
+        {
+          "query": "nhl",
+          "normQuery": "nhl",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "GB",
+          "headlines": [
+            "ROS Fantasy Hockey Rankings: Top 200 for December (2026)",
+            "Monday Standings: Goodbye, 2026"
+          ]
+        },
+        {
+          "query": "raccolta differenziata",
+          "normQuery": "raccolta differenziata",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "IT",
+          "headlines": [
+            "Raccolta differenziata, cambiamenti il 2 gennaio: previsto il ritiro dell’umido al posto della carta",
+            "Santa Severa, cambia la raccolta differenziata del 2 gennaio: quattro postazioni mobili per il conferimento"
+          ]
+        },
+        {
+          "query": "società sportiva lazio",
+          "normQuery": "societa sportiva lazio",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "IT",
+          "headlines": [
+            "Caso Zarate-Lazio, la procura della Figc aprirà un’inchiesta",
+            "Lazio, il caso Zarate può rovinare una stagione magica: l’accusa a Lotito e l’indagine Figc, cosa rischia il club"
+          ]
+        },
+        {
+          "query": "incidente stradale",
+          "normQuery": "incidente stradale",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "IT",
+          "headlines": [
+            "Incidente a Torino Santa Rita: scontro fra tre auto all'incrocio, un ferito in ospedale",
+            "Violento schianto all'incrocio tra tre auto, conducente estratto dalle lamiere e trasportato al Cto"
+          ]
+        },
+        {
+          "query": "napoli today",
+          "normQuery": "napoli today",
+          "trafficText": "500+",
+          "trafficNum": 500,
+          "geo": "IT",
+          "headlines": [
+            "Estrazioni Lotto e Superenalotto, i numeri fortunati di oggi 28 dicembre",
+            "Superenalotto, Lotto e 10 e Lotto oggi l'estrazione: i numeri vincenti di martedì 29 dicembre"
+          ]
+        },
+        {
+          "query": "tiempo",
+          "normQuery": "tiempo",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "IT",
+          "headlines": [
+            "Cambia el tiempo en Esquel: qué anticipa el pronóstico para los festejos de fin de año",
+            "¿Vuelve el asado del primero en el lago? Se viene una semana de calor en Esquel"
+          ]
+        },
+        {
+          "query": "weather",
+          "normQuery": "weather",
+          "trafficText": "2000+",
+          "trafficNum": 2000,
+          "geo": "IT",
+          "headlines": [
+            "Better weather seen ahead",
+            "Indian Army helicopters airdrop essential supplies to 10 snowbound villages after avalanches cut off road access"
+          ]
+        },
+        {
+          "query": "valter lavitola",
+          "normQuery": "valter lavitola",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "IT",
+          "headlines": [
+            "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'",
+            "Lavitola è indagato Estorsione: “Firma o scateno Report ”"
+          ]
+        },
+        {
+          "query": "investimento",
+          "normQuery": "investimento",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "IT",
+          "headlines": [
+            "Piano casa, sale a 3 miliardi l’investimento di Add Capital per 10mila alloggi: entrano Modena e Catania",
+            "Il Piano casa del governo esteso alla nostra città. Alloggi scontati di un terzo"
+          ]
+        },
+        {
+          "query": "milano finanza",
+          "normQuery": "milano finanza",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "IT",
+          "headlines": [
+            "Sofferenze, aumentano le cessioni delle banche. Crescono i prezzi di vendita sul mercato, stabile il tasso di recupero medio",
+            "Npe, in Italia stock in calo. In Francia e Germania deteriorati in crescita"
+          ]
+        },
+        {
+          "query": "disabilità",
+          "normQuery": "disabilita",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "IT",
+          "headlines": [
+            "INPS: Assegno ordinario di invalidità – semplificazione della domanda telematica",
+            "Legge 104 e disabilità, il check di fine anno: cosa scade, cosa rinnovare e quali diritti restano invariati nel 2027"
+          ]
+        },
+        {
+          "query": "reims",
+          "normQuery": "reims",
+          "trafficText": "2000+",
+          "trafficNum": 2000,
+          "geo": "FR",
+          "headlines": [
+            "Mis à la porte par sa mère à Reims après une brouille familiale, il lui réclame presque 100 000 euros huit ans plus tard",
+            "Viré de chez sa mère à Reims, il lui réclame plus de 91 000 euros : elle avait gardé de précieux documents"
+          ]
+        },
+        {
+          "query": "demi moore",
+          "normQuery": "demi moore",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "FR",
+          "headlines": [
+            "Scout Willis Shares a Peek at Her Family’s Holiday Traditions (Exclusive)",
+            "Demi Moore Gives a Behind-the-Scenes Look at Christmas With Her, Bruce Willis’ 3 Daughters"
+          ]
+        },
+        {
+          "query": "30 décembre",
+          "normQuery": "30 decembre",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "FR",
+          "headlines": [
+            "Astrologie. Votre horoscope signe par signe du mercredi 30 décembre",
+            "Horoscope du jour du 30 décembre 2026 pour les 12 signes"
+          ]
+        },
+        {
+          "query": "bernard hinault",
+          "normQuery": "bernard hinault",
+          "trafficText": "500+",
+          "trafficNum": 500,
+          "geo": "FR",
+          "headlines": [
+            "Du magasin de fleurs aux plus grands honneurs : Demi Vollering a pris son temps, mais elle a réalisé son rêve d'enfant",
+            "Pas la moitié d'une reine"
+          ]
+        },
+        {
+          "query": "weather",
+          "normQuery": "weather",
+          "trafficText": "1000+",
+          "trafficNum": 1000,
+          "geo": "FR",
+          "headlines": [
+            "Better weather seen ahead",
+            "Hazardous weather expected in Finger Lakes region"
+          ]
+        },
+        {
+          "query": "wetter",
+          "normQuery": "wetter",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "FR",
+          "headlines": [
+            "Wetter: Zum Jahreswechsel wird es in Hessen nass und windig",
+            "Sturm in München an Neujahr möglich: Gefahr durch fallende Äste"
+          ]
+        },
+        {
+          "query": "clima",
+          "normQuery": "clima",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "FR",
+          "headlines": []
+        },
+        {
+          "query": "gagnant prodiges 2026 emilia",
+          "normQuery": "gagnant prodiges 2026 emilia",
+          "trafficText": "2000+",
+          "trafficNum": 2000,
+          "geo": "FR",
+          "headlines": [
+            "La grande finale en replay - Prodiges",
+            "Ce soir à la télé : notre sélection du mardi 29 décembre"
+          ]
+        },
+        {
+          "query": "euromillions 29 decembre 2026",
+          "normQuery": "euromillions 29 decembre 2026",
+          "trafficText": "1000+",
+          "trafficNum": 1000,
+          "geo": "FR",
+          "headlines": [
+            "Euro Millions - 2026 - Episode 104 - EuroMillions - My Million",
+            "Résultats EuroMillions FDJ : quels sont les numéros gagnants de ce mardi 29 décembre ?"
+          ]
+        },
+        {
+          "query": "hava durumu",
+          "normQuery": "hava durumu",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "FR",
+          "headlines": [
+            "Son dakika haberi: Meteoroloji'den sağanak yağmur ve kar yağışı uyarısı - 30 Aralık hava durumu | Son dakika haberleri",
+            "Meteoroloji’den birçok bölge için kuvvetli yağış ve fırtına uyarısı"
+          ]
+        },
+        {
+          "query": "euromillones del martes",
+          "normQuery": "euromillones del martes",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "ES",
+          "headlines": [
+            "Euromillones: comprobar sorteo del martes 29 de diciembre",
+            "El Euromillones del martes deja un millón de euros en un municipio popular por su tradición panadera y 266.405,90 en una localidad valenciana"
+          ]
+        },
+        {
+          "query": "diego simeone",
+          "normQuery": "diego simeone",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "ES",
+          "headlines": [
+            "La impactante oferta que podría sacar a Simeone del Atlético de Madrid: se convertiría en el entrenador mejor pagado de la historia",
+            "¡Ya hay un sustituto para Diego Simeone en el Atlético de Madrid!"
+          ]
+        },
+        {
+          "query": "bertín osborne",
+          "normQuery": "bertin osborne",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "ES",
+          "headlines": [
+            "El duro golpe de Bertín Osborne esta Navidad: “Se van momentos inolvidables de bondad infinita”",
+            "Bertín Osborne lamenta la muerte de su más leal compañera: \"Bella, tranquila con un niño encima y en especial cuando era Kike\""
+          ]
+        },
+        {
+          "query": "donald trump ataque cuba",
+          "normQuery": "donald trump ataque cuba",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "ES",
+          "headlines": [
+            "Trump reúne a sus aliados del Escudo de las Américas en busca de apoyo frente a Cuba",
+            "Trump reúne en Mar-a-Lago a seis presidentes latinoamericanos con Cuba en el foco"
+          ]
+        },
+        {
+          "query": "kings - 76ers",
+          "normQuery": "kings 76ers",
+          "trafficText": "500+",
+          "trafficNum": 500,
+          "geo": "ES",
+          "headlines": [
+            "76ers 128-85 Kings (Dec 29, 2026) Game Recap",
+            "LeBron James posts fastest triple-double of career"
+          ]
+        },
+        {
+          "query": "santi aldama toledo",
+          "normQuery": "santi aldama toledo",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "ES",
+          "headlines": [
+            "Flagg mira a los ojos a Wembanyama",
+            "Santi Aldama se luce y resulta clave en la remontada los ‘Mavs’: «No habríamos ganado si no hubiera jugado así»"
+          ]
+        },
+        {
+          "query": "cayetana",
+          "normQuery": "cayetana",
+          "trafficText": "2000+",
+          "trafficNum": 2000,
+          "geo": "ES",
+          "headlines": [
+            "La marquesa Cayetana comienza a dar lecciones de etiqueta a los campesinos",
+            "El verso suelto"
+          ]
+        },
+        {
+          "query": "aday mara",
+          "normQuery": "aday mara",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "ES",
+          "headlines": [
+            "La increíble intrahistoria detrás de la épica victoria de los Thunder en Houston",
+            "Aday Mara se instala en la excelencia y Stephen Curry enciende las alarmas en la NBA"
+          ]
+        },
+        {
+          "query": "lakers - rockets",
+          "normQuery": "lakers rockets",
+          "trafficText": "2000+",
+          "trafficNum": 2000,
+          "geo": "ES",
+          "headlines": [
+            "【NBA GAME DAY】++ Rockets vs Lakers: Key Players, Injury Report and Prediction",
+            "Luka Doncic (quad) off injury report Tuesday"
+          ]
+        },
+        {
+          "query": "sepe subsidio mayores 52 años",
+          "normQuery": "sepe subsidio mayores 52 anos",
+          "trafficText": "1000+",
+          "trafficNum": 1000,
+          "geo": "ES",
+          "headlines": [
+            "El SEPE concederá a partir de 2027 el subsidio por desempleo a los trabajadores que acrediten rentas inferiores a esta cantidad",
+            "El BOE trae dos buenas noticias para los mayores de 52 años que cobran el subsidio del SEPE a partir del 1 de enero de 2027"
+          ]
+        },
+        {
+          "query": "philly",
+          "normQuery": "philly",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "CA",
+          "headlines": [
+            "Community remembers Girard College basketball standout killed in Philadelphia on Christmas Eve",
+            "15-year-old Shacore Myatt dreamed of pro basketball. He was fatally shot in Point Breeze on Christmas Eve."
+          ]
+        },
+        {
+          "query": "jennifer aniston",
+          "normQuery": "jennifer aniston",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "CA",
+          "headlines": [
+            "Jennifer Aniston, 57, Wore the Flattering Skinny-Jean Alternative Hailey Bieber, 30, Is Also on Board With",
+            "Jennifer Aniston Had a Go-To MAC Lipstick in the ’90s. She Described It as ‘a browny brick’"
+          ]
+        },
+        {
+          "query": "darius acuff jr.",
+          "normQuery": "darius acuff jr",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "CA",
+          "headlines": [
+            "Darius Acuff Jr. scores 14 points vs. 76ers",
+            "Clippers vs. Pacers injury report: Darius Garland, Pascal Siakam among players listed as questionable"
+          ]
+        },
+        {
+          "query": "jonathan massaquoi",
+          "normQuery": "jonathan massaquoi",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "CA",
+          "headlines": [
+            "Former NFL defensive end Jonathan Massaquoi dead at 38, Atlanta Falcons solemnly announce",
+            "Former Falcons DE Jonathan Massaquoi dies at 38"
+          ]
+        },
+        {
+          "query": "anthony stolarz",
+          "normQuery": "anthony stolarz",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "CA",
+          "headlines": [
+            "Gerard Gallant Makes First Goalie Decision As Maple Leafs Interim Coach",
+            "TOR@MTL: Stolarz with a great save against Alexandre Texier"
+          ]
+        },
+        {
+          "query": "dominick barlow",
+          "normQuery": "dominick barlow",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "CA",
+          "headlines": [
+            "Jaylen Brown’s Status Shift Shows Sixers Prioritizing Health Over Kings",
+            "76ers' LeBron James sits out vs. Clippers with lower back sciatica"
+          ]
+        },
+        {
+          "query": "lebron james",
+          "normQuery": "lebron james",
+          "trafficText": "1000+",
+          "trafficNum": 1000,
+          "geo": "CA",
+          "headlines": [
+            "LeBron James records fastest triple-double of career as 76ers beat Kings",
+            "Live updates: LeBron's triple-double powers Sixers to blowout win over Kings"
+          ]
+        },
+        {
+          "query": "north korea",
+          "normQuery": "north korea",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "CA",
+          "headlines": [
+            "North Korea's Kim calls US Cuba strike 'barbaric' despite 'good feelings' for Trump",
+            "North Korea’s Kim Cites ‘Good’ Trump Feelings, Slams Cuba Strike"
+          ]
+        },
+        {
+          "query": "excavator",
+          "normQuery": "excavator",
+          "trafficText": "100+",
+          "trafficNum": 100,
+          "geo": "CA",
+          "headlines": [
+            "Police looking for driver after excavator left behind following Surrey overpass strike",
+            "Driver abandons stolen excavator, trailer after Highway 1 overpass strike"
+          ]
+        },
+        {
+          "query": "aaron taylor johnson",
+          "normQuery": "aaron taylor johnson",
+          "trafficText": "200+",
+          "trafficNum": 200,
+          "geo": "CA",
+          "headlines": [
+            "Aaron Taylor-Johnson Says There’s No ‘Animosity’ Between Him and Robert Pattinson After James Bond Casting",
+            "Aaron Taylor-Johnson Officially Responds to Robert Pattinson Becoming James Bond: \"No Animosity\""
+          ]
+        }
+      ]
+    },
     {
       "ts": 1798610469177,
       "source": "cloud",
@@ -56148,1500 +57586,6 @@
           "headlines": [
             "“Così ti viene un infarto”: show di La Russa quando scoppia la bagarre in Aula. E deride una senatrice: “Brava, brava…”",
             "Attacco Usa a Cuba, Fratoianni (Avs): Governo italiano condanni Trump e revochi embargo"
-          ]
-        }
-      ]
-    },
-    {
-      "ts": 1798480872315,
-      "source": "cloud",
-      "players": [
-        {
-          "tmId": "8198",
-          "name": "Cristiano  Ronaldo",
-          "normName": "cristiano ronaldo",
-          "marketValue": "€10.00M",
-          "relativeUrl": "/cristiano-ronaldo/profil/spieler/8198",
-          "ranks": {
-            "com": 1,
-            "co.uk": 1,
-            "es": 5
-          }
-        },
-        {
-          "tmId": "911990",
-          "name": "Ilyes Hamache",
-          "normName": "ilyes hamache",
-          "marketValue": "€2.50M",
-          "relativeUrl": "/ilyes-hamache/profil/spieler/911990",
-          "ranks": {
-            "com": 2,
-            "co.uk": 2,
-            "de": 1,
-            "fr": 1,
-            "es": 1,
-            "nl": 1
-          }
-        },
-        {
-          "tmId": "791528",
-          "name": "Telmo Arcanjo",
-          "normName": "telmo arcanjo",
-          "marketValue": "€2.50M",
-          "relativeUrl": "/telmo-arcanjo/profil/spieler/791528",
-          "ranks": {
-            "com": 3,
-            "co.uk": 5
-          }
-        },
-        {
-          "tmId": "499721",
-          "name": "Wendel",
-          "normName": "wendel",
-          "marketValue": "€12.00M",
-          "relativeUrl": "/wendel/profil/spieler/499721",
-          "ranks": {
-            "com": 4,
-            "co.uk": 9
-          }
-        },
-        {
-          "tmId": "1435791",
-          "name": "Samuele Esposito",
-          "normName": "samuele esposito",
-          "marketValue": null,
-          "relativeUrl": "/samuele-esposito/profil/spieler/1435791",
-          "ranks": {
-            "com": 5,
-            "co.uk": 4
-          }
-        },
-        {
-          "tmId": "917911",
-          "name": "Anis Hadj Moussa",
-          "normName": "anis hadj moussa",
-          "marketValue": "€32.00M",
-          "relativeUrl": "/anis-hadj-moussa/profil/spieler/917911",
-          "ranks": {
-            "com": 6,
-            "co.uk": 6,
-            "de": 2,
-            "fr": 2,
-            "nl": 2
-          }
-        },
-        {
-          "tmId": "28003",
-          "name": "Lionel Messi",
-          "normName": "lionel messi",
-          "marketValue": "€15.00M",
-          "relativeUrl": "/lionel-messi/profil/spieler/28003",
-          "ranks": {
-            "com": 7,
-            "co.uk": 7
-          }
-        },
-        {
-          "tmId": "184892",
-          "name": "Florian Thauvin",
-          "normName": "florian thauvin",
-          "marketValue": "€5.00M",
-          "relativeUrl": "/florian-thauvin/profil/spieler/184892",
-          "ranks": {
-            "com": 8
-          }
-        },
-        {
-          "tmId": "983364",
-          "name": "Freddy Mbemba",
-          "normName": "freddy mbemba",
-          "marketValue": "€3.50M",
-          "relativeUrl": "/freddy-mbemba/profil/spieler/983364",
-          "ranks": {
-            "com": 9,
-            "co.uk": 8
-          }
-        },
-        {
-          "tmId": "562284",
-          "name": "Nemanja Tekijaški",
-          "normName": "nemanja tekijaski",
-          "marketValue": "€900.00K",
-          "relativeUrl": "/nemanja-tekijaski/profil/spieler/562284",
-          "ranks": {
-            "com": 10,
-            "co.uk": 3
-          }
-        },
-        {
-          "tmId": "937958",
-          "name": "Lamine Yamal",
-          "normName": "lamine yamal",
-          "marketValue": "€250.00M",
-          "relativeUrl": "/lamine-yamal/profil/spieler/937958",
-          "ranks": {
-            "co.uk": 10
-          }
-        },
-        {
-          "tmId": "111078",
-          "name": "Emil Forsberg",
-          "normName": "emil forsberg",
-          "marketValue": "€1.80M",
-          "relativeUrl": "/emil-forsberg/profil/spieler/111078",
-          "ranks": {
-            "us": 1
-          }
-        },
-        {
-          "tmId": "418560",
-          "name": "Erling Haaland",
-          "normName": "erling haaland",
-          "marketValue": "€220.00M",
-          "relativeUrl": "/erling-haaland/profil/spieler/418560",
-          "ranks": {
-            "us": 2
-          }
-        },
-        {
-          "tmId": "607854",
-          "name": "Éderson",
-          "normName": "ederson",
-          "marketValue": "€34.00M",
-          "relativeUrl": "/ederson/profil/spieler/607854",
-          "ranks": {
-            "us": 3
-          }
-        },
-        {
-          "tmId": "1168219",
-          "name": "Said El Mala",
-          "normName": "said el mala",
-          "marketValue": "€55.00M",
-          "relativeUrl": "/said-el-mala/profil/spieler/1168219",
-          "ranks": {
-            "us": 4
-          }
-        },
-        {
-          "tmId": "926309",
-          "name": "Shea Lacey",
-          "normName": "shea lacey",
-          "marketValue": "€15.00M",
-          "relativeUrl": "/shea-lacey/profil/spieler/926309",
-          "ranks": {
-            "us": 5
-          }
-        },
-        {
-          "tmId": "922441",
-          "name": "Maximilian Kissel",
-          "normName": "maximilian kissel",
-          "marketValue": null,
-          "relativeUrl": "/maximilian-kissel/profil/spieler/922441",
-          "ranks": {
-            "us": 6
-          }
-        },
-        {
-          "tmId": "462250",
-          "name": "João Félix",
-          "normName": "joao felix",
-          "marketValue": "€30.00M",
-          "relativeUrl": "/joao-felix/profil/spieler/462250",
-          "ranks": {
-            "us": 7
-          }
-        },
-        {
-          "tmId": "489893",
-          "name": "Yuri Alberto",
-          "normName": "yuri alberto",
-          "marketValue": "€20.00M",
-          "relativeUrl": "/yuri-alberto/profil/spieler/489893",
-          "ranks": {
-            "us": 8
-          }
-        },
-        {
-          "tmId": "3373",
-          "name": "Ronaldinho",
-          "normName": "ronaldinho",
-          "marketValue": "€0.00",
-          "relativeUrl": "/ronaldinho/profil/spieler/3373",
-          "ranks": {
-            "us": 9
-          }
-        },
-        {
-          "tmId": "561613",
-          "name": "Joan García",
-          "normName": "joan garcia",
-          "marketValue": "€45.00M",
-          "relativeUrl": "/joan-garcia/profil/spieler/561613",
-          "ranks": {
-            "us": 10
-          }
-        },
-        {
-          "tmId": "744728",
-          "name": "Arijon Ibrahimoviç",
-          "normName": "arijon ibrahimovic",
-          "marketValue": "€10.00M",
-          "relativeUrl": "/arijon-ibrahimovic/profil/spieler/744728",
-          "ranks": {
-            "de": 3
-          }
-        },
-        {
-          "tmId": "707219",
-          "name": "Steven Nador",
-          "normName": "steven nador",
-          "marketValue": "€5.50M",
-          "relativeUrl": "/steven-nador/profil/spieler/707219",
-          "ranks": {
-            "de": 4
-          }
-        },
-        {
-          "tmId": "982855",
-          "name": "Reda Belahyane",
-          "normName": "reda belahyane",
-          "marketValue": "€20.00M",
-          "relativeUrl": "/reda-belahyane/profil/spieler/982855",
-          "ranks": {
-            "de": 5
-          }
-        },
-        {
-          "tmId": "1375227",
-          "name": "Thiago Pitarch",
-          "normName": "thiago pitarch",
-          "marketValue": "€18.00M",
-          "relativeUrl": "/thiago-pitarch/profil/spieler/1375227",
-          "ranks": {
-            "de": 6,
-            "es": 8
-          }
-        },
-        {
-          "tmId": "484547",
-          "name": "Jeremie Frimpong",
-          "normName": "jeremie frimpong",
-          "marketValue": "€25.00M",
-          "relativeUrl": "/jeremie-frimpong/profil/spieler/484547",
-          "ranks": {
-            "de": 7
-          }
-        },
-        {
-          "tmId": "258923",
-          "name": "Marcus Rashford",
-          "normName": "marcus rashford",
-          "marketValue": "€25.00M",
-          "relativeUrl": "/marcus-rashford/profil/spieler/258923",
-          "ranks": {
-            "de": 8
-          }
-        },
-        {
-          "tmId": "717346",
-          "name": "Sanoussy Ba",
-          "normName": "sanoussy ba",
-          "marketValue": "€250.00K",
-          "relativeUrl": "/sanoussy-ba/profil/spieler/717346",
-          "ranks": {
-            "de": 9
-          }
-        },
-        {
-          "tmId": "565821",
-          "name": "Mika Biereth",
-          "normName": "mika biereth",
-          "marketValue": "€10.00M",
-          "relativeUrl": "/mika-biereth/profil/spieler/565821",
-          "ranks": {
-            "de": 10
-          }
-        },
-        {
-          "tmId": "342229",
-          "name": "Kylian Mbappé",
-          "normName": "kylian mbappe",
-          "marketValue": "€200.00M",
-          "relativeUrl": "/kylian-mbappe/profil/spieler/342229",
-          "ranks": {
-            "fr": 3
-          }
-        },
-        {
-          "tmId": "845654",
-          "name": "Kenan Yıldız",
-          "normName": "kenan yildiz",
-          "marketValue": "€75.00M",
-          "relativeUrl": "/kenan-yildiz/profil/spieler/845654",
-          "ranks": {
-            "fr": 4,
-            "it": 4
-          }
-        },
-        {
-          "tmId": "786079",
-          "name": "Antoine Lemarié",
-          "normName": "antoine lemarie",
-          "marketValue": "€10.00K",
-          "relativeUrl": "/antoine-lemarie/profil/spieler/786079",
-          "ranks": {
-            "fr": 5
-          }
-        },
-        {
-          "tmId": "250041",
-          "name": "Modibo Tounkara",
-          "normName": "modibo tounkara",
-          "marketValue": null,
-          "relativeUrl": "/modibo-tounkara/profil/spieler/250041",
-          "ranks": {
-            "fr": 6
-          }
-        },
-        {
-          "tmId": "1138758",
-          "name": "Geovany Quenda",
-          "normName": "geovany quenda",
-          "marketValue": "€40.00M",
-          "relativeUrl": "/geovany-quenda/profil/spieler/1138758",
-          "ranks": {
-            "fr": 7
-          }
-        },
-        {
-          "tmId": "45146",
-          "name": "Mario Balotelli",
-          "normName": "mario balotelli",
-          "marketValue": "€0.00",
-          "relativeUrl": "/mario-balotelli/profil/spieler/45146",
-          "ranks": {
-            "fr": 8
-          }
-        },
-        {
-          "tmId": "536835",
-          "name": "Amad Diallo",
-          "normName": "amad diallo",
-          "marketValue": "€40.00M",
-          "relativeUrl": "/amad-diallo/profil/spieler/536835",
-          "ranks": {
-            "fr": 9,
-            "it": 2
-          }
-        },
-        {
-          "tmId": "857079",
-          "name": "Mohamed Belloumi",
-          "normName": "mohamed belloumi",
-          "marketValue": "€25.00M",
-          "relativeUrl": "/mohamed-belloumi/profil/spieler/857079",
-          "ranks": {
-            "fr": 10
-          }
-        },
-        {
-          "tmId": "258027",
-          "name": "Renato Sanches",
-          "normName": "renato sanches",
-          "marketValue": "€1.50M",
-          "relativeUrl": "/renato-sanches/profil/spieler/258027",
-          "ranks": {
-            "es": 2
-          }
-        },
-        {
-          "tmId": "548188",
-          "name": "Germán Valera",
-          "normName": "german valera",
-          "marketValue": "€7.00M",
-          "relativeUrl": "/german-valera/profil/spieler/548188",
-          "ranks": {
-            "es": 3
-          }
-        },
-        {
-          "tmId": "1390649",
-          "name": "Yan Diomande",
-          "normName": "yan diomande",
-          "marketValue": "€120.00M",
-          "relativeUrl": "/yan-diomande/profil/spieler/1390649",
-          "ranks": {
-            "es": 4
-          }
-        },
-        {
-          "tmId": "997814",
-          "name": "Gonzalo Petit",
-          "normName": "gonzalo petit",
-          "marketValue": "€2.00M",
-          "relativeUrl": "/gonzalo-petit/profil/spieler/997814",
-          "ranks": {
-            "es": 6
-          }
-        },
-        {
-          "tmId": "435983",
-          "name": "Marcos Montiel",
-          "normName": "marcos montiel",
-          "marketValue": "€250.00K",
-          "relativeUrl": "/marcos-montiel/profil/spieler/435983",
-          "ranks": {
-            "es": 7
-          }
-        },
-        {
-          "tmId": "343537",
-          "name": "Artem Dovbyk",
-          "normName": "artem dovbyk",
-          "marketValue": "€10.00M",
-          "relativeUrl": "/artem-dovbyk/profil/spieler/343537",
-          "ranks": {
-            "es": 9
-          }
-        },
-        {
-          "tmId": "237051",
-          "name": "Matías Catalán",
-          "normName": "matias catalan",
-          "marketValue": "€350.00K",
-          "relativeUrl": "/matias-catalan/profil/spieler/237051",
-          "ranks": {
-            "es": 10
-          }
-        },
-        {
-          "tmId": "1141857",
-          "name": "Matej Deket",
-          "normName": "matej deket",
-          "marketValue": "€800.00K",
-          "relativeUrl": "/matej-deket/profil/spieler/1141857",
-          "ranks": {
-            "it": 1
-          }
-        },
-        {
-          "tmId": "866250",
-          "name": "Seydou Fini",
-          "normName": "seydou fini",
-          "marketValue": "€3.50M",
-          "relativeUrl": "/seydou-fini/profil/spieler/866250",
-          "ranks": {
-            "it": 3
-          }
-        },
-        {
-          "tmId": "351809",
-          "name": "Robin Le Normand",
-          "normName": "robin le normand",
-          "marketValue": "€15.00M",
-          "relativeUrl": "/robin-le-normand/profil/spieler/351809",
-          "ranks": {
-            "it": 5
-          }
-        },
-        {
-          "tmId": "973249",
-          "name": "Jalen Blesa",
-          "normName": "jalen blesa",
-          "marketValue": "€2.50M",
-          "relativeUrl": "/jalen-blesa/profil/spieler/973249",
-          "ranks": {
-            "it": 6
-          }
-        },
-        {
-          "tmId": "1020191",
-          "name": "Ismaëlo Ganiou",
-          "normName": "ismaelo ganiou",
-          "marketValue": "€30.00M",
-          "relativeUrl": "/ismaelo-ganiou/profil/spieler/1020191",
-          "ranks": {
-            "it": 7
-          }
-        },
-        {
-          "tmId": "811779",
-          "name": "Alejandro Garnacho",
-          "normName": "alejandro garnacho",
-          "marketValue": "€15.00M",
-          "relativeUrl": "/alejandro-garnacho/profil/spieler/811779",
-          "ranks": {
-            "it": 8
-          }
-        },
-        {
-          "tmId": "1048147",
-          "name": "Federico Cassa",
-          "normName": "federico cassa",
-          "marketValue": "€700.00K",
-          "relativeUrl": "/federico-cassa/profil/spieler/1048147",
-          "ranks": {
-            "it": 9
-          }
-        },
-        {
-          "tmId": "1221818",
-          "name": "André",
-          "normName": "andre",
-          "marketValue": "€16.00M",
-          "relativeUrl": "/andre/profil/spieler/1221818",
-          "ranks": {
-            "it": 10
-          }
-        },
-        {
-          "tmId": "1083024",
-          "name": "Ichem Ferrah",
-          "normName": "ichem ferrah",
-          "marketValue": "€2.00M",
-          "relativeUrl": "/ichem-ferrah/profil/spieler/1083024",
-          "ranks": {
-            "nl": 3
-          }
-        },
-        {
-          "tmId": "404694",
-          "name": "Mees Kaandorp",
-          "normName": "mees kaandorp",
-          "marketValue": "€350.00K",
-          "relativeUrl": "/mees-kaandorp/profil/spieler/404694",
-          "ranks": {
-            "nl": 4
-          }
-        },
-        {
-          "tmId": "961050",
-          "name": "Ismaël Baouf",
-          "normName": "ismael baouf",
-          "marketValue": "€5.00M",
-          "relativeUrl": "/ismael-baouf/profil/spieler/961050",
-          "ranks": {
-            "nl": 5
-          }
-        },
-        {
-          "tmId": "415381",
-          "name": "Mats Wieffer",
-          "normName": "mats wieffer",
-          "marketValue": "€20.00M",
-          "relativeUrl": "/mats-wieffer/profil/spieler/415381",
-          "ranks": {
-            "nl": 6
-          }
-        },
-        {
-          "tmId": "357826",
-          "name": "Thomas Buitink",
-          "normName": "thomas buitink",
-          "marketValue": "€0.00",
-          "relativeUrl": "/thomas-buitink/profil/spieler/357826",
-          "ranks": {
-            "nl": 7
-          }
-        },
-        {
-          "tmId": "346567",
-          "name": "Luca Pellegrini",
-          "normName": "luca pellegrini",
-          "marketValue": "€3.00M",
-          "relativeUrl": "/luca-pellegrini/profil/spieler/346567",
-          "ranks": {
-            "nl": 8
-          }
-        },
-        {
-          "tmId": "88755",
-          "name": "Kevin De Bruyne",
-          "normName": "kevin de bruyne",
-          "marketValue": "€5.00M",
-          "relativeUrl": "/kevin-de-bruyne/profil/spieler/88755",
-          "ranks": {
-            "nl": 9
-          }
-        },
-        {
-          "tmId": "813073",
-          "name": "Rodney Kroeze",
-          "normName": "rodney kroeze",
-          "marketValue": null,
-          "relativeUrl": "/rodney-kroeze/profil/spieler/813073",
-          "ranks": {
-            "nl": 10
-          }
-        }
-      ],
-      "googleTrends": [
-        {
-          "query": "harry potter films",
-          "normQuery": "harry potter films",
-          "trafficText": "1000+",
-          "trafficNum": 1000,
-          "geo": "GB",
-          "headlines": [
-            "Who Is HBO’s “Harry Potter” Reboot For?",
-            "Fans weigh in on the new 'Harry Potter' TV series and the early verdict is overwhelmingly positive"
-          ]
-        },
-        {
-          "query": "dorking wanderers",
-          "normQuery": "dorking wanderers",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "GB",
-          "headlines": [
-            "Farnham Town vs Dorking Wanderers: National League N / S stats & head-to-head",
-            "Farnham Town beaten by Dorking Wanderers in front of club-record crowd"
-          ]
-        },
-        {
-          "query": "dwp",
-          "normQuery": "dwp",
-          "trafficText": "1000+",
-          "trafficNum": 1000,
-          "geo": "GB",
-          "headlines": [
-            "More than 1m pensioners missing out on DWP payment worth £5,959",
-            "Brits aged over 66 could be due £5,959 a year from DWP - no means testing"
-          ]
-        },
-        {
-          "query": "bad sisters",
-          "normQuery": "bad sisters",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "GB",
-          "headlines": [
-            "Bad Sisters Season 3: Will It Happen, and How Does It End?",
-            "‘Bad Sisters’ Probably Won’t Be Back For Season 3, But It’s A Bit Difficult to Tell"
-          ]
-        },
-        {
-          "query": "baller league",
-          "normQuery": "baller league",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "GB",
-          "headlines": [
-            "How to watch Baller League Final Four: Live stream, TV channel, kick-off time and head-to-head stats",
-            "Baller League UK Final Four Odds"
-          ]
-        },
-        {
-          "query": "allegra bambi haines",
-          "normQuery": "allegra bambi haines",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "GB",
-          "headlines": [
-            "The Chase ends Christmas episode with emotional tribute after tragic death",
-            "The quiz show paid tribute during its festive special"
-          ]
-        },
-        {
-          "query": "david moyes",
-          "normQuery": "david moyes",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "GB",
-          "headlines": [
-            "David Moyes: Wayne Rooney says criticism unfair but can he survive latest slump?",
-            "Problems are piling up at Everton – here is what’s going wrong"
-          ]
-        },
-        {
-          "query": "allianz stadium",
-          "normQuery": "allianz stadium",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "GB",
-          "headlines": [
-            "Allianz Stadium to stage more events to boost revenue",
-            "Beyoncé and beyond: RFU granted planning permission for more Twickenham concerts"
-          ]
-        },
-        {
-          "query": "isthmian league",
-          "normQuery": "isthmian league",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "GB",
-          "headlines": [
-            "Report: Lockyer strikes against former club as Faversham put four past Ashford",
-            "Title-chasers make festive statement signing"
-          ]
-        },
-        {
-          "query": "chester fc",
-          "normQuery": "chester fc",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "GB",
-          "headlines": [
-            "Southport vs Chester: National League N / S stats & head-to-head",
-            "Chester secure win at Southport as Weeks scores from his own half!"
-          ]
-        },
-        {
-          "query": "how did the today show hosts announce emilie ikeda's baby birth",
-          "normQuery": "how did the today show hosts announce emilie ikeda s baby birth",
-          "trafficText": "1000+",
-          "trafficNum": 1000,
-          "geo": "US",
-          "headlines": [
-            "Emilie Ikeda Welcomes Her First Baby! See Sweet Pics of the Mom and Daughter",
-            "‘Today’ Hosts Celebrate Star Welcoming Baby No. 1 on Christmas"
-          ]
-        },
-        {
-          "query": "lakers 7-2 center acquisition",
-          "normQuery": "lakers 7 2 center acquisition",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "US",
-          "headlines": [
-            "Lakers Urged to Cut Ties With $52M Star to Address Pressing Roster Concern",
-            "Lakers' new Sandro Mamukelashvili strategy underscores need for frontcourt upgrade"
-          ]
-        },
-        {
-          "query": "globe soccer awards 2026",
-          "normQuery": "globe soccer awards 2026",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "US",
-          "headlines": [
-            "'I don't see it as pressure!' - Lamine Yamal opens up on life as Barcelona's No.10 after collecting La Liga's Best Player award",
-            "Globe Soccer Awards 2026: Full list of winners"
-          ]
-        },
-        {
-          "query": "popular haircuts in 2027",
-          "normQuery": "popular haircuts in 2027",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "US",
-          "headlines": [
-            "The 7 Haircut Trends That’ll Be Everywhere in 2027",
-            "From Shadow Blonde To Moody Berry: 8 Hair Colour Trends Set To Take Over In 2027"
-          ]
-        },
-        {
-          "query": "aeropuerto internacional de miami",
-          "normQuery": "aeropuerto internacional de miami",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "US",
-          "headlines": [
-            "Ataque de EEUU a Cuba provoca interrupciones de vuelos en el Caribe y más allá",
-            "Al menos 27 vuelos cancelados hacia y desde Cuba tras ataques de EEUU: qué hacer si tienes un boleto"
-          ]
-        },
-        {
-          "query": "ian rapoport mike mccarthy update",
-          "normQuery": "ian rapoport mike mccarthy update",
-          "trafficText": "5000+",
-          "trafficNum": 5000,
-          "geo": "US",
-          "headlines": [
-            "Sources shed light on embattled Mike McCarthy's clock management sequence",
-            "Cup of Joe (Starkey): Steelers’ sneak attempt at Mike McCarthy damage control was beyond laughable"
-          ]
-        },
-        {
-          "query": "major richard star act",
-          "normQuery": "major richard star act",
-          "trafficText": "1000+",
-          "trafficNum": 1000,
-          "geo": "US",
-          "headlines": [
-            "Trump signs a law upping compensation for medically retired veterans with combat-related injuries",
-            "Trump signs bipartisan veterans bill"
-          ]
-        },
-        {
-          "query": "american airlines cuba faa ban",
-          "normQuery": "american airlines cuba faa ban",
-          "trafficText": "2000+",
-          "trafficNum": 2000,
-          "geo": "US",
-          "headlines": [
-            "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
-            "FAA extends flight restrictions over Cuba until Tuesday morning"
-          ]
-        },
-        {
-          "query": "is amon ra going to play",
-          "normQuery": "is amon ra going to play",
-          "trafficText": "2000+",
-          "trafficNum": 2000,
-          "geo": "US",
-          "headlines": [
-            "Amon-Ra St. Brown Doing All He Can To Play Monday Night vs. The Giants, Per Jay Glazer",
-            "Is Amon-Ra St. Brown playing today? Latest updates on Lions WR"
-          ]
-        },
-        {
-          "query": "gta 6 player complaints fix",
-          "normQuery": "gta 6 player complaints fix",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "US",
-          "headlines": [
-            "‘GTA 6’ Is About To Patch A Widespread Player Complaint",
-            "Rockstar Quietly Adds GTA 6 Vignette Filter Option But There’s a Catch"
-          ]
-        },
-        {
-          "query": "roma",
-          "normQuery": "roma",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "AU",
-          "headlines": [
-            "Unai Emery says Alejandro Garnacho has asked to leave Aston Villa",
-            "Alejandro Garnacho: Unai Emery says Argentina forward wants to leave Aston Villa in January"
-          ]
-        },
-        {
-          "query": "bank",
-          "normQuery": "bank",
-          "trafficText": "1000+",
-          "trafficNum": 1000,
-          "geo": "AU",
-          "headlines": [
-            "China Tightens Corporate Payment Controls Following Cyberattacks",
-            "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say"
-          ]
-        },
-        {
-          "query": "meteor shower",
-          "normQuery": "meteor shower",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "AU",
-          "headlines": [
-            "A Major Meteor Shower Opens 2027: The Night Sky This Week",
-            "'Fireball' meteor shower to end the year and start 2027"
-          ]
-        },
-        {
-          "query": "the times of india",
-          "normQuery": "the times of india",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "AU",
-          "headlines": [
-            "Quote of the day by Morgan Freeman: ‘Don’t fool yourself into thinking you are something you’re not’",
-            "The bad data scientist"
-          ]
-        },
-        {
-          "query": "7 news",
-          "normQuery": "7 news",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "AU",
-          "headlines": [
-            "Trump signs a law upping compensation for medically retired veterans with combat-related injuries",
-            "Trump signs bipartisan veterans bill"
-          ]
-        },
-        {
-          "query": "lily collins",
-          "normQuery": "lily collins",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "AU",
-          "headlines": [
-            "‘Who approved this?’: Viewers roast Netflix",
-            "TV and Film Mistakes Spotted on Social Media: From ‘Gossip Girl’ Wardrobe Issues to ‘Friends’ Casting Mishaps"
-          ]
-        },
-        {
-          "query": "brisbane heat vs adelaide strikers standings",
-          "normQuery": "brisbane heat vs adelaide strikers standings",
-          "trafficText": "20000+",
-          "trafficNum": 20000,
-          "geo": "AU",
-          "headlines": [
-            "Big Bash League 2026-27 LIVE: Brisbane Heat vs Adelaide Strikers - cricket score & commentary",
-            "Curran holds nerve in final-ball thriller at Gabba"
-          ]
-        },
-        {
-          "query": "afl player death",
-          "normQuery": "afl player death",
-          "trafficText": "1000+",
-          "trafficNum": 1000,
-          "geo": "AU",
-          "headlines": [
-            "‘Youth is so precious’: Promising young AFL star’s death rocks community",
-            "Tributes flow after tragic death of Oakleigh Chargers captain, aged 18"
-          ]
-        },
-        {
-          "query": "afl player missing",
-          "normQuery": "afl player missing",
-          "trafficText": "20000+",
-          "trafficNum": 20000,
-          "geo": "AU",
-          "headlines": [
-            "Man missing after boat capsizes in Murray River, New South Wales",
-            "‘Failed to resurface’: Fears for AFL star"
-          ]
-        },
-        {
-          "query": "tony de zorzi",
-          "normQuery": "tony de zorzi",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "AU",
-          "headlines": [
-            "South Africa's Tony de Zorzi completes 1,000 Test runs: Stats",
-            "Cricket Coverage - IND vs SL, 3rd T20I Analysis"
-          ]
-        },
-        {
-          "query": "antoine semenyo",
-          "normQuery": "antoine semenyo",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "ES",
-          "headlines": [
-            "\"Rodri has eyes in the back of his head, he finds a pass without looking\"",
-            "Fans set to be disappointed by Chelsea’s January transfer plans according to Athletic piece"
-          ]
-        },
-        {
-          "query": "laliga fc futures",
-          "normQuery": "laliga fc futures",
-          "trafficText": "1000+",
-          "trafficNum": 1000,
-          "geo": "ES",
-          "headlines": [
-            "LaLiga FC Futures, en directo: Madrid, Barça y Atleti, en cuartos",
-            "Real Madrid, Atlético, FC Barcelona, Espanyol y PSG, primeros clasificados para los cuartos de final de LALIGA FC FUTURES"
-          ]
-        },
-        {
-          "query": "andrew garfield",
-          "normQuery": "andrew garfield",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "ES",
-          "headlines": [
-            "Luca Guadagnino’s ‘Artificial’ and the Man-Children of Tech",
-            "‘Artificial’ is the scariest movie of the year — and it’s real"
-          ]
-        },
-        {
-          "query": "malo gusto",
-          "normQuery": "malo gusto",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "ES",
-          "headlines": [
-            "Atlético de Madrid | Acelerón por Malo Gusto",
-            "Xabi Alonso frena al Atlético: cuenta con Malo Gusto en el Chelsea hasta verano"
-          ]
-        },
-        {
-          "query": "nacho abad",
-          "normQuery": "nacho abad",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "ES",
-          "headlines": [
-            "Telecinco mueve ficha con Nacho Abad y Código 10: mucho más que un cambio de cadena",
-            "Mediaset asciende a Nacho Abad: ‘Código 10’ se emitirá en Telecinco"
-          ]
-        },
-        {
-          "query": "tyler dorsey",
-          "normQuery": "tyler dorsey",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "ES",
-          "headlines": [
-            "Dorsey, Smith, Diarra y Satoransky, nombres para un cierre de mercado",
-            "Nick Smith Jr., en el mercado de la Euroliga: 10,8 puntos cuando juega y menos de tres minutos en su última aparición"
-          ]
-        },
-        {
-          "query": "asraf beno",
-          "normQuery": "asraf beno",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "ES",
-          "headlines": [
-            "El plan más especial de Isa Pantoja y Asraf Beno esta Navidad",
-            "Isa Pi, volcada en Asraf y sus hijos tras 'plantón' a Isabel Pantoja y Kiko Rivera en Navidad"
-          ]
-        },
-        {
-          "query": "gta 6",
-          "normQuery": "gta 6",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "ES",
-          "headlines": [
-            "‘GTA 6’ Is About To Patch A Widespread Player Complaint",
-            "GTA 6 Dataminer Finds A Much-Requested Feature In Game Files"
-          ]
-        },
-        {
-          "query": "eva cárdenas",
-          "normQuery": "eva cardenas",
-          "trafficText": "2000+",
-          "trafficNum": 2000,
-          "geo": "ES",
-          "headlines": [
-            "Eva Cárdenas da una lección de estilo a los 61 años paseando por Coruña con Alberto Nuñez Feijóo",
-            "La Razón cambia de musa ante la inminente llegada de Feijóo a La Moncloa: Eva Cárdenas, su nueva Ayuso"
-          ]
-        },
-        {
-          "query": "gta vi pc",
-          "normQuery": "gta vi pc",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "ES",
-          "headlines": [
-            "Nexus Mods says GTA 6 PC release date is coming soon while promoting modathon",
-            "GTA 6 PC Modathon and Vortex Support Planned by Nexus Mods; Rockstar Has Not Announced a PC Release"
-          ]
-        },
-        {
-          "query": "muriel robin",
-          "normQuery": "muriel robin",
-          "trafficText": "1000+",
-          "trafficNum": 1000,
-          "geo": "FR",
-          "headlines": [
-            "Muriel Robin : « Pierre Palmade m’a donné envie de lui donner une autre chance »",
-            "\"J’entends dans ses mots ce que beaucoup avaient envie d’entendre\" : Muriel Robin prête à ouvrir un nouveau chapitre avec Pierre Palmade bientôt 4 ans après ce qui s’est passé"
-          ]
-        },
-        {
-          "query": "gien",
-          "normQuery": "gien",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "FR",
-          "headlines": [
-            "Un homme de 41 ans retrouvé mort à Gien, deux personnes en détention provisoire",
-            "Mort d'un homme retrouvé dans une baignoire à Gien : deux hommes en détention provisoire"
-          ]
-        },
-        {
-          "query": "kader meïté",
-          "normQuery": "kader meite",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "FR",
-          "headlines": []
-        },
-        {
-          "query": "digger",
-          "normQuery": "digger",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "FR",
-          "headlines": [
-            "The year in flops, from 'Digger' to 'Madden,' and what lessons Hollywood can learn from them",
-            "The 17 worst movies of 2026"
-          ]
-        },
-        {
-          "query": "grand orient de france",
-          "normQuery": "grand orient de france",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "FR",
-          "headlines": [
-            "Un homme de 22 ans, soupçonné d'avoir mené une cyberattaque contre le Grand Orient de France, sera jugé le 8 janvier",
-            "Piratage du Grand Orient de France : un jeune homme soupçonné de faire partie de l’« Akatsuki cyber team » sera jugé en janvier"
-          ]
-        },
-        {
-          "query": "éric perrot",
-          "normQuery": "eric perrot",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "FR",
-          "headlines": [
-            "Athlètes français de l'année 2026 | A la 10e place : Lou Jeanmonnot, reine de cristal (et de métal)",
-            "Biathlon : Lou Jeanmonnot troisième du classement de la Championne des championnes 2026, Quentin Fillon-Maillet, Julia Simon et Eric Perrot dans le top 10"
-          ]
-        },
-        {
-          "query": "station de recharge",
-          "normQuery": "station de recharge",
-          "trafficText": "2000+",
-          "trafficNum": 2000,
-          "geo": "FR",
-          "headlines": [
-            "Plusieurs bornes de recharge pour voitures électriques ne pourront plus être installées à domicile dès le 1er janvier à cause d'une nouvelle réglementation européenne",
-            "Recharge à domicile : la nouvelle norme du 1er janvier fait que certaines bornes de recharge ne pourront plus être posées chez soi"
-          ]
-        },
-        {
-          "query": "maud (star academy)",
-          "normQuery": "maud star academy",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "FR",
-          "headlines": [
-            "Star Academy 2026 - Quotidienne 77 du 27 décembre 2026",
-            "Star Academy : après douze primes, Maud est éliminée de l’aventure"
-          ]
-        },
-        {
-          "query": "taux directeur",
-          "normQuery": "taux directeur",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "FR",
-          "headlines": [
-            "Livrets d'épargne: quand allez-vous toucher vos intérêts?",
-            "Livret A : pourquoi votre épargne vous rapportera plus d'argent cette année"
-          ]
-        },
-        {
-          "query": "sélectionneur",
-          "normQuery": "selectionneur",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "FR",
-          "headlines": [
-            "Paulo Duarte quitte son poste de sélectionneur de Guinée pour salaires impayés",
-            "Football : le sélectionneur de la Guinée quitte son poste après plusieurs mois de salaires impayés"
-          ]
-        },
-        {
-          "query": "jannik sinner",
-          "normQuery": "jannik sinner",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "DE",
-          "headlines": [
-            "Il Natale a Sesto, la festa con gli amici, poi partenza per Doha: i piani di Sinner per un gran rientro",
-            "Sinner 'paparazzato' in vacanza: Jannik in montagna... senza sci"
-          ]
-        },
-        {
-          "query": "pickleball",
-          "normQuery": "pickleball",
-          "trafficText": "5000+",
-          "trafficNum": 5000,
-          "geo": "DE",
-          "headlines": [
-            "7 Best Pickleball Shoes in 2026",
-            "Do We Really Need All Those Pickleball Courts?"
-          ]
-        },
-        {
-          "query": "lotto",
-          "normQuery": "lotto",
-          "trafficText": "1000+",
-          "trafficNum": 1000,
-          "geo": "DE",
-          "headlines": [
-            "Lotto in NRW 2026: 40 neue Millionäre - einer knackt den Eurojackpot mit 120 Millionen Euro.",
-            "Lotto-Gewinne 2026: Mann aus dem Raum Heilbronn hält Jahresrekord"
-          ]
-        },
-        {
-          "query": "volleyball",
-          "normQuery": "volleyball",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "DE",
-          "headlines": [
-            "Adelphi Volleyball Coach MacKnight Marks 20 Seasons, 418 Wins",
-            "Ex-Crystal Lake volleyball coach gets jail time after pleading guilty to felony aggravated DUI"
-          ]
-        },
-        {
-          "query": "hasan ismaik",
-          "normQuery": "hasan ismaik",
-          "trafficText": "1000+",
-          "trafficNum": 1000,
-          "geo": "DE",
-          "headlines": [
-            "'Ein Schlag ins Herz': 1860-Präsident Mang kann sich Seitenhieb gegen Ismaik nicht verkneifen",
-            "Jahresrückblick von Max Brunner: Freiheit für Sechzig!"
-          ]
-        },
-        {
-          "query": "neuseeland",
-          "normQuery": "neuseeland",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "DE",
-          "headlines": [
-            "Fußball - kurioses Eigentor in Neuseeland: Jos Oluwayemi patzt wie Piplica",
-            "Vorschau: Mit dem Zug durch Neuseeland (1/2) • Die Nordinsel: Das vulkanische Herz"
-          ]
-        },
-        {
-          "query": "christina block",
-          "normQuery": "christina block",
-          "trafficText": "2000+",
-          "trafficNum": 2000,
-          "geo": "DE",
-          "headlines": [
-            "Christina Block: Ein Urteil ist nahe (und für die Angeklagte sieht es schlecht aus)",
-            "Highlight Folge: Christina und Eugen Block - das Finale des Entführungs-Prozesses"
-          ]
-        },
-        {
-          "query": "wer weiß denn sowas heute",
-          "normQuery": "wer weiss denn sowas heute",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "DE",
-          "headlines": [
-            "Vorschau: Wer weiß denn sowas? • mit Kai Pflaume",
-            "Heute zeigt die ARD \"Wer weiß denn sowas?\" gleich zweimal! Das müsst ihr zur Ausstrahlung wissen"
-          ]
-        },
-        {
-          "query": "oxford university",
-          "normQuery": "oxford university",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "DE",
-          "headlines": [
-            "Emma Watson shares career update after stepping away from acting",
-            "Emma Watson Earns a Masters Degree as 'Harry Potter' Series Premieres"
-          ]
-        },
-        {
-          "query": "spiel",
-          "normQuery": "spiel",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "DE",
-          "headlines": [
-            "Epic Games Store bietet Sci-Fi-Horror-Spiel für 24 Stunden kostenlos an",
-            "Hollywood öffnete für einen Horror-Hit seine Archive – Epic Games verschenkt das Ergebnis"
-          ]
-        },
-        {
-          "query": "gta 6 player complaints fix",
-          "normQuery": "gta 6 player complaints fix",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "CA",
-          "headlines": [
-            "‘GTA 6’ Is About To Patch A Widespread Player Complaint",
-            "Rockstar Quietly Adds GTA 6 Vignette Filter Option But There’s a Catch"
-          ]
-        },
-        {
-          "query": "2027 horoscopes",
-          "normQuery": "2027 horoscopes",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "CA",
-          "headlines": [
-            "Your Sagittarius Monthly Horoscope for January 2027",
-            "Sagittarius 2027 Tarot Horoscope: Your Card Of The Year & Monthly Readings"
-          ]
-        },
-        {
-          "query": "delta collision",
-          "normQuery": "delta collision",
-          "trafficText": "10000+",
-          "trafficNum": 10000,
-          "geo": "CA",
-          "headlines": [
-            "Delta flight lands safely after midair collision alert triggered in incident involving private jet",
-            "Flight Carrying 106 Passengers Avoids Midair Collision After Private Jet Descends Without Authorization"
-          ]
-        },
-        {
-          "query": "katie sigmond",
-          "normQuery": "katie sigmond",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "CA",
-          "headlines": [
-            "Katie Sigmond teases new project after provocative nude photoshoot",
-            "Golf Influencer Katie Sigmond Shares Nude Photos on Instagram"
-          ]
-        },
-        {
-          "query": "france beaudoin",
-          "normQuery": "france beaudoin",
-          "trafficText": "1000+",
-          "trafficNum": 1000,
-          "geo": "CA",
-          "headlines": [
-            "France Beaudoin est portée disparue quelques jours avant En direct du jour de l’An",
-            "France Beaudoin portée disparue? Voici où elle se cachait!"
-          ]
-        },
-        {
-          "query": "six kings slam 2026",
-          "normQuery": "six kings slam 2026",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "CA",
-          "headlines": [
-            "Six Kings Slam: Alexander Zverev sets up Novak Djokovic semi-final, Lorenzo Musetti to face Carlos Alcaraz",
-            "Six Kings Slam 2026 Quarterfinals Scores, Bracket, Results, Highlights, Semis Schedule"
-          ]
-        },
-        {
-          "query": "kit harington",
-          "normQuery": "kit harington",
-          "trafficText": "1000+",
-          "trafficNum": 1000,
-          "geo": "CA",
-          "headlines": [
-            "‘Harry Potter’ Star Kit Harington Says “People Have Very Strong Feelings” About J.K. Rowling Controversy: “Requires Compassion and Nuance”",
-            "Harry Potter Season 2's Kit Harington Reacts To J.K. Rowling’s Controversies"
-          ]
-        },
-        {
-          "query": "juniors hockey schedule",
-          "normQuery": "juniors hockey schedule",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "CA",
-          "headlines": [
-            "Canada aims to continue strong World Juniors start against Latvia on TSN",
-            "World Juniors Schedule For Today: When To Watch Canada vs Latvia, USA vs Slovakia"
-          ]
-        },
-        {
-          "query": "tempête de neige québec",
-          "normQuery": "tempete de neige quebec",
-          "trafficText": "2000+",
-          "trafficNum": 2000,
-          "geo": "CA",
-          "headlines": [
-            "Tempête hivernale: jusqu’à 30 cm de neige et 100 km/h de vent au Québec",
-            "Neige, grésil ou pluie attendus sur l’Est-du-Québec"
-          ]
-        },
-        {
-          "query": "real madrid club de fútbol",
-          "normQuery": "real madrid club de futbol",
-          "trafficText": "100+",
-          "trafficNum": 100,
-          "geo": "CA",
-          "headlines": [
-            "El encuentro de Cristiano y Mbappé: \"Con la velocidad del Kylian de ahora llegaría a los 2.000 goles\"",
-            "¡Cristiano Ronaldo recibe el «Greatest Award» en los Globe Soccer Awards!"
-          ]
-        },
-        {
-          "query": "ignazio la russa",
-          "normQuery": "ignazio la russa",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "IT",
-          "headlines": [
-            "La Russa lancia l'ipotesi di Meloni al Quirinale, ira del campo largo",
-            "Ignazio La Russa candida Giorgia Meloni al Quirinale: \"Sarebbe un vantaggio per tutti\""
-          ]
-        },
-        {
-          "query": "george russell",
-          "normQuery": "george russell",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "IT",
-          "headlines": [
-            "Antonelli-Verstappen, legame indissolubile. E Kimi sgancia la bomba: \"Nel 2028 correremo insieme\"",
-            "Amicizia a rischio? Antonelli Vs. Verstappen, la sfida più calda e attesa del 2027"
-          ]
-        },
-        {
-          "query": "jannik sinner",
-          "normQuery": "jannik sinner",
-          "trafficText": "5000+",
-          "trafficNum": 5000,
-          "geo": "IT",
-          "headlines": [
-            "Alcaraz: \"Sinner, ci manchi. E ti do un consiglio\"",
-            "Alcaraz attende Musetti: \"Gioco elegante, sarà un piacere\". E lancia la sfida a Sinner"
-          ]
-        },
-        {
-          "query": "'ndrangheta",
-          "normQuery": "ndrangheta",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "IT",
-          "headlines": [
-            "La 'ndrangheta mette radici in Brianza: la mappa dei cinque locali mafiosi",
-            "Relazione Dia, anche a Monza e in Brianza le mafie fanno affari tra cantieri e ristoranti"
-          ]
-        },
-        {
-          "query": "programmi tv stasera 28 dicembre 2026",
-          "normQuery": "programmi tv stasera 28 dicembre 2026",
-          "trafficText": "2000+",
-          "trafficNum": 2000,
-          "geo": "IT",
-          "headlines": [
-            "Stasera in TV: film, programmi e serie di oggi lunedì 28 dicembre",
-            "Michelle Hunziker contro Max Pezzali (e Mauro Repetto): cosa succede stasera in TV"
-          ]
-        },
-        {
-          "query": "schumacher",
-          "normQuery": "schumacher",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "IT",
-          "headlines": [
-            "Bugatti EB110 Super Sport di Michael Schumacher: asta e valore | Quattroruote.it",
-            "Michael Schumacher, torna in vendita la sua mitica Bugatti. Incidentata e alluvionata, nel 2010 costava 600.000 euro. Oggi vale 8 milioni"
-          ]
-        },
-        {
-          "query": "anna safroncik",
-          "normQuery": "anna safroncik",
-          "trafficText": "2000+",
-          "trafficNum": 2000,
-          "geo": "IT",
-          "headlines": [
-            "Leonardo Lini: «Io e Anna Safroncik non siamo una coppia: che tristezza se a Ballando ci avete votato solo per quello»",
-            "Leonardo Lini su Ballando con le Stelle: \"Mi porto a casa ricordi ed emozioni che non dimenticherò\""
-          ]
-        },
-        {
-          "query": "giudice",
-          "normQuery": "giudice",
-          "trafficText": "500+",
-          "trafficNum": 500,
-          "geo": "IT",
-          "headlines": [
-            "Consulta, stipendi aumentati del 30%: i giudici arrivano a 467.000 euro lordi",
-            "Premio “Merito e Valore”, il riconoscimento alla giudice Mariano"
-          ]
-        },
-        {
-          "query": "economia",
-          "normQuery": "economia",
-          "trafficText": "200+",
-          "trafficNum": 200,
-          "geo": "IT",
-          "headlines": [
-            "Economia, il Gruppo BCC Iccrea tra le 100 banche più solide al mondo",
-            "La moda di Ferretti e Moschino verso Oxy e i cinesi di SeptWolves: offerte attese entro fine anno"
           ]
         }
       ]
